@@ -1,0 +1,1365 @@
+task,model,model_id,architecture,params_b,load_mode,condition,context_mode,k,eval_id,gold_highlight,retrieval_query,ppl,loss,total_latency_s,prompt_tokens,target_tokens,peak_gpu_mem_gb,gold_rank,recall_at_k,bm25_index_size_mb
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_0,Gina Louise Causey was charged with criminal mischief but wont face jail .,Gina Louise Causey was charged with criminal mischief but wont face jail .,479.2391423207726,6.172199726104736,0.18772803246974945,11,15,14.715213298797607,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_0,Gina Louise Causey was charged with criminal mischief but wont face jail .,Gina Louise Causey was charged with criminal mischief but wont face jail .,147.342625181565,4.99276065826416,0.11455165967345238,178,15,14.914390563964844,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_1,"A large crowd walks the footsteps of those who marched 50 years ago .
+They are crossing the Edmund Pettus Bridge, named for a former KKK leader .
+President Obama called Saturday for renewal of Voting Rights Act .","A large crowd walks the footsteps of those who marched 50 years ago .
+They are crossing the Edmund Pettus Bridge, named for a former KKK leader .
+President Obama called Saturday for renewal of Voting Rights Act .",48.49228137109138,3.8814046382904053,0.05147332698106766,11,44,14.749668598175049,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_1,"A large crowd walks the footsteps of those who marched 50 years ago .
+They are crossing the Edmund Pettus Bridge, named for a former KKK leader .
+President Obama called Saturday for renewal of Voting Rights Act .","A large crowd walks the footsteps of those who marched 50 years ago .
+They are crossing the Edmund Pettus Bridge, named for a former KKK leader .
+President Obama called Saturday for renewal of Voting Rights Act .",47.75812392870324,3.8661491870880127,0.09383932873606682,186,44,14.958271026611328,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_2,"Pan Yi went digging with a friend in the mountains in Shiyan, Hubei, China .
+Unearthed tuber which looks just like character from 2014 Marvel film .
+Tree-like humanoid first appeared as earth invader in comics in 1960 .
+Plenty wanted to pose with root, which is the same size as Pan Yi himself .
+Plant's root, flower, and leaf used in Chinese medicine since at least 200BC .","Pan Yi went digging with a friend in the mountains in Shiyan, Hubei, China .
+Unearthed tuber which looks just like character from 2014 Marvel film .
+Tree-like humanoid first appeared as earth invader in comics in 1960 .
+Plenty wanted to pose with root, which is the same size as Pan Yi himself .
+Plant's root, flower, and leaf used in Chinese medicine since at least 200BC .",53.65202160783388,3.9825191497802734,0.0627826638519764,11,96,14.811454772949219,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_2,"Pan Yi went digging with a friend in the mountains in Shiyan, Hubei, China .
+Unearthed tuber which looks just like character from 2014 Marvel film .
+Tree-like humanoid first appeared as earth invader in comics in 1960 .
+Plenty wanted to pose with root, which is the same size as Pan Yi himself .
+Plant's root, flower, and leaf used in Chinese medicine since at least 200BC .","Pan Yi went digging with a friend in the mountains in Shiyan, Hubei, China .
+Unearthed tuber which looks just like character from 2014 Marvel film .
+Tree-like humanoid first appeared as earth invader in comics in 1960 .
+Plenty wanted to pose with root, which is the same size as Pan Yi himself .
+Plant's root, flower, and leaf used in Chinese medicine since at least 200BC .",11.812247930247645,2.469136953353882,0.12056663259863853,200,96,15.037591457366943,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_3,"Analize Osceola of Hollywood, Florida, called police on Thursday to say that Ahizya Osceola, 3, was missing .
+She later admitted that she hid the dead body of the boy, who was covered in bruises, in a trash bag and then stored it in her laundry room .
+She also claims she tried to perform CPR on the boy when she heard him moaning in his bed at 4am, but he died soon after .
+At no point did she tell anyone in the house about his condition, including her own mother who was staying with her and is a nurse .
+She has checked into a mental hospital, while her husband Nelson has lost custody's of the couple's children .
+An autopsy is expected to be released Thursday .","Analize Osceola of Hollywood, Florida, called police on Thursday to say that Ahizya Osceola, 3, was missing .
+She later admitted that she hid the dead body of the boy, who was covered in bruises, in a trash bag and then stored it in her laundry room .
+She also claims she tried to perform CPR on the boy when she heard him moaning in his bed at 4am, but he died soon after .
+At no point did she tell anyone in the house about his condition, including her own mother who was staying with her and is a nurse .
+She has checked into a mental hospital, while her husband Nelson has lost custody's of the couple's children .
+An autopsy is expected to be released Thursday .",24.777303080049144,3.209928035736084,0.07732447981834412,11,152,14.878170490264893,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_3,"Analize Osceola of Hollywood, Florida, called police on Thursday to say that Ahizya Osceola, 3, was missing .
+She later admitted that she hid the dead body of the boy, who was covered in bruises, in a trash bag and then stored it in her laundry room .
+She also claims she tried to perform CPR on the boy when she heard him moaning in his bed at 4am, but he died soon after .
+At no point did she tell anyone in the house about his condition, including her own mother who was staying with her and is a nurse .
+She has checked into a mental hospital, while her husband Nelson has lost custody's of the couple's children .
+An autopsy is expected to be released Thursday .","Analize Osceola of Hollywood, Florida, called police on Thursday to say that Ahizya Osceola, 3, was missing .
+She later admitted that she hid the dead body of the boy, who was covered in bruises, in a trash bag and then stored it in her laundry room .
+She also claims she tried to perform CPR on the boy when she heard him moaning in his bed at 4am, but he died soon after .
+At no point did she tell anyone in the house about his condition, including her own mother who was staying with her and is a nurse .
+She has checked into a mental hospital, while her husband Nelson has lost custody's of the couple's children .
+An autopsy is expected to be released Thursday .",11.443179821254578,2.4373939037323,0.10501373931765556,187,152,15.087747573852539,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_4,"Swatch will use low cost NFC chips to add payment capabilities to watch .
+CEO Nick Hayek said Apple's launch was a 'fantastic opportunity'
+Refused to reveal details of watch - which will be on sale in two months .","Swatch will use low cost NFC chips to add payment capabilities to watch .
+CEO Nick Hayek said Apple's launch was a 'fantastic opportunity'
+Refused to reveal details of watch - which will be on sale in two months .",72.7722658468823,4.28733491897583,0.04674722999334335,11,47,14.75375509262085,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_4,"Swatch will use low cost NFC chips to add payment capabilities to watch .
+CEO Nick Hayek said Apple's launch was a 'fantastic opportunity'
+Refused to reveal details of watch - which will be on sale in two months .","Swatch will use low cost NFC chips to add payment capabilities to watch .
+CEO Nick Hayek said Apple's launch was a 'fantastic opportunity'
+Refused to reveal details of watch - which will be on sale in two months .",19.434194186838308,2.967034101486206,0.08132535964250565,182,47,14.956509590148926,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_5,"Author HQ is one of the most popular features of the fair .
+The three days of seminars will give writers knowledge and tools needed .
+The fair takes place from April 14 to 16 at Olympia, West London .","Author HQ is one of the most popular features of the fair .
+The three days of seminars will give writers knowledge and tools needed .
+The fair takes place from April 14 to 16 at Olympia, West London .",56.19025071669932,4.028743267059326,0.047374237328767776,11,45,14.75020170211792,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_5,"Author HQ is one of the most popular features of the fair .
+The three days of seminars will give writers knowledge and tools needed .
+The fair takes place from April 14 to 16 at Olympia, West London .","Author HQ is one of the most popular features of the fair .
+The three days of seminars will give writers knowledge and tools needed .
+The fair takes place from April 14 to 16 at Olympia, West London .",15.595539730283729,2.7469849586486816,0.08381089940667152,171,45,14.941709518432617,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_6,"List split into two parts and appears to be in two sets of handwriting .
+Top part details items such as underwear and phones to buy before travel .
+Bottom half lists costs of crossing Turkish border into Syria on arrival .
+Total cost of all items was £2,190, including £1,000 aeroplane tickets .","List split into two parts and appears to be in two sets of handwriting .
+Top part details items such as underwear and phones to buy before travel .
+Bottom half lists costs of crossing Turkish border into Syria on arrival .
+Total cost of all items was £2,190, including £1,000 aeroplane tickets .",69.20297531455935,4.237043857574463,0.05442218482494354,11,67,14.777092933654785,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_6,"List split into two parts and appears to be in two sets of handwriting .
+Top part details items such as underwear and phones to buy before travel .
+Bottom half lists costs of crossing Turkish border into Syria on arrival .
+Total cost of all items was £2,190, including £1,000 aeroplane tickets .","List split into two parts and appears to be in two sets of handwriting .
+Top part details items such as underwear and phones to buy before travel .
+Bottom half lists costs of crossing Turkish border into Syria on arrival .
+Total cost of all items was £2,190, including £1,000 aeroplane tickets .",34.392875186957774,3.5378494262695312,0.08118854835629463,174,67,14.971785545349121,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_7,"Leo Dennis Kozlowski, 68, now lives in a small, rented apartment in midtown Manhattan with third wife Kimberly .
+Kozlowski was jailed in 2005 for taking unauthorized bonuses, conspiracy and other charges .
+He became known as 'piggy' after NY Post published details of his $30M corporate apartment - complete with $6,000 shower curtain .
+He spent seven years in jail and is no longer on parole .","Leo Dennis Kozlowski, 68, now lives in a small, rented apartment in midtown Manhattan with third wife Kimberly .
+Kozlowski was jailed in 2005 for taking unauthorized bonuses, conspiracy and other charges .
+He became known as 'piggy' after NY Post published details of his $30M corporate apartment - complete with $6,000 shower curtain .
+He spent seven years in jail and is no longer on parole .",29.944549019161784,3.3993473052978516,0.05634212866425514,11,96,14.811454772949219,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_7,"Leo Dennis Kozlowski, 68, now lives in a small, rented apartment in midtown Manhattan with third wife Kimberly .
+Kozlowski was jailed in 2005 for taking unauthorized bonuses, conspiracy and other charges .
+He became known as 'piggy' after NY Post published details of his $30M corporate apartment - complete with $6,000 shower curtain .
+He spent seven years in jail and is no longer on parole .","Leo Dennis Kozlowski, 68, now lives in a small, rented apartment in midtown Manhattan with third wife Kimberly .
+Kozlowski was jailed in 2005 for taking unauthorized bonuses, conspiracy and other charges .
+He became known as 'piggy' after NY Post published details of his $30M corporate apartment - complete with $6,000 shower curtain .
+He spent seven years in jail and is no longer on parole .",8.839846853465131,2.179269552230835,0.10006348788738251,201,96,15.037928104400635,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_8,"Everyday objects with many closely-packed holes can be a trigger for people who report suffering from trypophobia .
+The circular layout of apps on the Apple iWatch can trigger panic attacks .
+The predominantly latent phobia is associated with ancient threats such as beehives and venous creatures .
+The iWatch was launched on Monday with prices starting at $349 .","Everyday objects with many closely-packed holes can be a trigger for people who report suffering from trypophobia .
+The circular layout of apps on the Apple iWatch can trigger panic attacks .
+The predominantly latent phobia is associated with ancient threats such as beehives and venous creatures .
+The iWatch was launched on Monday with prices starting at $349 .",58.63467562535251,4.07132625579834,0.05376794561743736,11,73,14.783514976501465,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_8,"Everyday objects with many closely-packed holes can be a trigger for people who report suffering from trypophobia .
+The circular layout of apps on the Apple iWatch can trigger panic attacks .
+The predominantly latent phobia is associated with ancient threats such as beehives and venous creatures .
+The iWatch was launched on Monday with prices starting at $349 .","Everyday objects with many closely-packed holes can be a trigger for people who report suffering from trypophobia .
+The circular layout of apps on the Apple iWatch can trigger panic attacks .
+The predominantly latent phobia is associated with ancient threats such as beehives and venous creatures .
+The iWatch was launched on Monday with prices starting at $349 .",18.9581884552945,2.9422359466552734,0.09969861805438995,185,73,14.992339611053467,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_9,"Nottinghamshire have moved to sign Zimbabwe batsman Brendan Taylor .
+County side are depleted by injuries to Michael Lumb and Jake Libby .
+The 29-year-old has impressed at the 2015 Cricket World Cup .","Nottinghamshire have moved to sign Zimbabwe batsman Brendan Taylor .
+County side are depleted by injuries to Michael Lumb and Jake Libby .
+The 29-year-old has impressed at the 2015 Cricket World Cup .",40.20132156833538,3.6938998699188232,0.04666483402252197,11,52,14.758493900299072,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_9,"Nottinghamshire have moved to sign Zimbabwe batsman Brendan Taylor .
+County side are depleted by injuries to Michael Lumb and Jake Libby .
+The 29-year-old has impressed at the 2015 Cricket World Cup .","Nottinghamshire have moved to sign Zimbabwe batsman Brendan Taylor .
+County side are depleted by injuries to Michael Lumb and Jake Libby .
+The 29-year-old has impressed at the 2015 Cricket World Cup .",20.555259131555726,3.0231168270111084,0.07713799551129341,165,52,14.943016052246094,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_10,"Lottie, 17, walked in Sonia Rykiel show .
+Her first fashion show but she's starred in countless glossy campaigns .
+Is the daughter of Kate's father and his second wife .","Lottie, 17, walked in Sonia Rykiel show .
+Her first fashion show but she's starred in countless glossy campaigns .
+Is the daughter of Kate's father and his second wife .",193.39841508987652,5.264752388000488,0.04453928768634796,11,40,14.745522022247314,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_10,"Lottie, 17, walked in Sonia Rykiel show .
+Her first fashion show but she's starred in countless glossy campaigns .
+Is the daughter of Kate's father and his second wife .","Lottie, 17, walked in Sonia Rykiel show .
+Her first fashion show but she's starred in countless glossy campaigns .
+Is the daughter of Kate's father and his second wife .",49.84086214844896,3.9088351726531982,0.07899453863501549,202,40,14.97221565246582,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_11,"Scientists combined 18-years of ice thinning data from three satellites .
+Until 2003, West Antarctic losses were balanced by East Antarctic gains .
+But after that, western losses accelerated and gains in the east ended .
+Some ice shelves in the Amundsen  could disappear within this century .","Scientists combined 18-years of ice thinning data from three satellites .
+Until 2003, West Antarctic losses were balanced by East Antarctic gains .
+But after that, western losses accelerated and gains in the east ended .
+Some ice shelves in the Amundsen  could disappear within this century .",33.723226298434035,3.5181868076324463,0.051958534866571426,11,61,14.770222663879395,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_11,"Scientists combined 18-years of ice thinning data from three satellites .
+Until 2003, West Antarctic losses were balanced by East Antarctic gains .
+But after that, western losses accelerated and gains in the east ended .
+Some ice shelves in the Amundsen  could disappear within this century .","Scientists combined 18-years of ice thinning data from three satellites .
+Until 2003, West Antarctic losses were balanced by East Antarctic gains .
+But after that, western losses accelerated and gains in the east ended .
+Some ice shelves in the Amundsen  could disappear within this century .",23.011047051275092,3.135974407196045,0.07975208759307861,191,61,14.98434066772461,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_12,"Wayne Rooney re-enacted boxing after a video emerged which appears to show him being knocked out by former team-mate Phil Bardsley .
+Gareth Bale hit back at recent criticism with goal celebration on Sunday .","Wayne Rooney re-enacted boxing after a video emerged which appears to show him being knocked out by former team-mate Phil Bardsley .
+Gareth Bale hit back at recent criticism with goal celebration on Sunday .",67.00196368165027,4.204721927642822,0.04467287287116051,11,43,14.748382091522217,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_12,"Wayne Rooney re-enacted boxing after a video emerged which appears to show him being knocked out by former team-mate Phil Bardsley .
+Gareth Bale hit back at recent criticism with goal celebration on Sunday .","Wayne Rooney re-enacted boxing after a video emerged which appears to show him being knocked out by former team-mate Phil Bardsley .
+Gareth Bale hit back at recent criticism with goal celebration on Sunday .",12.472139828215695,2.5234973430633545,0.07719966769218445,171,43,14.939083099365234,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_13,"Search for victims of AirAsia plane crash is finally coming to an end .
+AirAsia founder Tony Fernandes admits recovery mission is ending .
+He is in 'constant dialogue' with the families of those still missing .
+Mr Fernandes also said he supported better aircraft tracking technology .
+The plane crashed into the Java Sea on December 28, killing all 162 people .","Search for victims of AirAsia plane crash is finally coming to an end .
+AirAsia founder Tony Fernandes admits recovery mission is ending .
+He is in 'constant dialogue' with the families of those still missing .
+Mr Fernandes also said he supported better aircraft tracking technology .
+The plane crashed into the Java Sea on December 28, killing all 162 people .",21.49830490884016,3.067974090576172,0.05325600504875183,11,75,14.786688804626465,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_13,"Search for victims of AirAsia plane crash is finally coming to an end .
+AirAsia founder Tony Fernandes admits recovery mission is ending .
+He is in 'constant dialogue' with the families of those still missing .
+Mr Fernandes also said he supported better aircraft tracking technology .
+The plane crashed into the Java Sea on December 28, killing all 162 people .","Search for victims of AirAsia plane crash is finally coming to an end .
+AirAsia founder Tony Fernandes admits recovery mission is ending .
+He is in 'constant dialogue' with the families of those still missing .
+Mr Fernandes also said he supported better aircraft tracking technology .
+The plane crashed into the Java Sea on December 28, killing all 162 people .",14.360103123382025,2.6644537448883057,0.09875855594873428,188,75,14.997093677520752,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_14,"Ted Cruz's decision to jump-start the 2016 election season is an implicit admission of the challenges he faces .
+Cruz will fight a bevy of other candidates for the votes of the Christian right .","Ted Cruz's decision to jump-start the 2016 election season is an implicit admission of the challenges he faces .
+Cruz will fight a bevy of other candidates for the votes of the Christian right .",51.75247038781683,3.94647216796875,0.044733040034770966,11,43,14.748382091522217,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_14,"Ted Cruz's decision to jump-start the 2016 election season is an implicit admission of the challenges he faces .
+Cruz will fight a bevy of other candidates for the votes of the Christian right .","Ted Cruz's decision to jump-start the 2016 election season is an implicit admission of the challenges he faces .
+Cruz will fight a bevy of other candidates for the votes of the Christian right .",58.13763880127981,4.0628132820129395,0.07720199227333069,174,43,14.943016052246094,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_15,"More than 25,000 will attend the London Super Comic Book Convention .
+TV presenter Jonathan Ross and Storage Wars' Sean Kelly among guests .
+Fans dressed up as their favourite characters such as Batman and Joker .
+Jack Sparrow, Groot and Bane were also popular costumes this year .","More than 25,000 will attend the London Super Comic Book Convention .
+TV presenter Jonathan Ross and Storage Wars' Sean Kelly among guests .
+Fans dressed up as their favourite characters such as Batman and Joker .
+Jack Sparrow, Groot and Bane were also popular costumes this year .",48.92619362789345,3.890312910079956,0.05162135884165764,11,60,14.768800735473633,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_15,"More than 25,000 will attend the London Super Comic Book Convention .
+TV presenter Jonathan Ross and Storage Wars' Sean Kelly among guests .
+Fans dressed up as their favourite characters such as Batman and Joker .
+Jack Sparrow, Groot and Bane were also popular costumes this year .","More than 25,000 will attend the London Super Comic Book Convention .
+TV presenter Jonathan Ross and Storage Wars' Sean Kelly among guests .
+Fans dressed up as their favourite characters such as Batman and Joker .
+Jack Sparrow, Groot and Bane were also popular costumes this year .",11.605102409315974,2.4514448642730713,0.07859058305621147,173,60,14.962103843688965,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_16,"Large Hadron Collider is about to ramp up for its second three-year run .
+So-called Big Bang Machine has already found the elusive Higgs Boson .
+Expert believe it could find dark matter .","Large Hadron Collider is about to ramp up for its second three-year run .
+So-called Big Bang Machine has already found the elusive Higgs Boson .
+Expert believe it could find dark matter .",51.2679764545118,3.9370663166046143,0.04432102292776108,11,41,14.745742321014404,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_16,"Large Hadron Collider is about to ramp up for its second three-year run .
+So-called Big Bang Machine has already found the elusive Higgs Boson .
+Expert believe it could find dark matter .","Large Hadron Collider is about to ramp up for its second three-year run .
+So-called Big Bang Machine has already found the elusive Higgs Boson .
+Expert believe it could find dark matter .",57.03346662837828,4.043638229370117,0.08252489566802979,191,41,14.960090637207031,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_17,"Religion professor Mark Goodacre appears in each episode of the program .
+He defends the carbon dating used to determine the age of the Shroud of Turin .","Religion professor Mark Goodacre appears in each episode of the program .
+He defends the carbon dating used to determine the age of the Shroud of Turin .",59.55147749036173,4.086841106414795,0.04589293524622917,11,32,14.734598636627197,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_17,"Religion professor Mark Goodacre appears in each episode of the program .
+He defends the carbon dating used to determine the age of the Shroud of Turin .","Religion professor Mark Goodacre appears in each episode of the program .
+He defends the carbon dating used to determine the age of the Shroud of Turin .",25.803274288235425,3.2505013942718506,0.07667339593172073,179,32,14.935270309448242,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_18,"Great Britain beat the United States 3-2 in Davis Cup in Glasgow .
+They will now play France in the quarter-finals on July 17-19 .
+The tie is likely to be played on grass but Wimbledon is ruled out .
+Andy Murray admitted he would prefer the tie on grass rather than indoor .
+WATCH: Murray stitches up GB team-mate Dominic Inglot .","Great Britain beat the United States 3-2 in Davis Cup in Glasgow .
+They will now play France in the quarter-finals on July 17-19 .
+The tie is likely to be played on grass but Wimbledon is ruled out .
+Andy Murray admitted he would prefer the tie on grass rather than indoor .
+WATCH: Murray stitches up GB team-mate Dominic Inglot .",24.71835868459366,3.2075462341308594,0.05312620475888252,11,77,14.789217948913574,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_18,"Great Britain beat the United States 3-2 in Davis Cup in Glasgow .
+They will now play France in the quarter-finals on July 17-19 .
+The tie is likely to be played on grass but Wimbledon is ruled out .
+Andy Murray admitted he would prefer the tie on grass rather than indoor .
+WATCH: Murray stitches up GB team-mate Dominic Inglot .","Great Britain beat the United States 3-2 in Davis Cup in Glasgow .
+They will now play France in the quarter-finals on July 17-19 .
+The tie is likely to be played on grass but Wimbledon is ruled out .
+Andy Murray admitted he would prefer the tie on grass rather than indoor .
+WATCH: Murray stitches up GB team-mate Dominic Inglot .",13.881748803564408,2.630574941635132,0.09844018146395683,182,77,14.992634296417236,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_19,"David Pearce, from Walsall, beat more than 6,000 entrants in competition .
+The 15-year-old's design  unveiled by George Osborne at today's budget .
+Schoolboy was told he had won in a phone call from the Chancellor .
+It shows a rose, a leek, a thistle and a shamrock to represent UK countries .
+Current £1 has been in circulation since 1983 - longer than average coin .
+Experts say new bi-metallic coin will be most secure in circulation in world .","David Pearce, from Walsall, beat more than 6,000 entrants in competition .
+The 15-year-old's design  unveiled by George Osborne at today's budget .
+Schoolboy was told he had won in a phone call from the Chancellor .
+It shows a rose, a leek, a thistle and a shamrock to represent UK countries .
+Current £1 has been in circulation since 1983 - longer than average coin .
+Experts say new bi-metallic coin will be most secure in circulation in world .",18.917114716018286,2.9400670528411865,0.05624362453818321,11,111,14.828850746154785,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_19,"David Pearce, from Walsall, beat more than 6,000 entrants in competition .
+The 15-year-old's design  unveiled by George Osborne at today's budget .
+Schoolboy was told he had won in a phone call from the Chancellor .
+It shows a rose, a leek, a thistle and a shamrock to represent UK countries .
+Current £1 has been in circulation since 1983 - longer than average coin .
+Experts say new bi-metallic coin will be most secure in circulation in world .","David Pearce, from Walsall, beat more than 6,000 entrants in competition .
+The 15-year-old's design  unveiled by George Osborne at today's budget .
+Schoolboy was told he had won in a phone call from the Chancellor .
+It shows a rose, a leek, a thistle and a shamrock to represent UK countries .
+Current £1 has been in circulation since 1983 - longer than average coin .
+Experts say new bi-metallic coin will be most secure in circulation in world .",8.186163606443168,2.102445363998413,0.10024450346827507,202,111,15.057152271270752,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_20,"Labour leader ranked fourth by his local paper in town where he is MP .
+Elected mayor, council chief executive and popstar Louis Tomlinson .
+One Direction singer grew up in the town and tried to buy football club .
+Miliband has been MP for Doncaster North since the 2005 general election .","Labour leader ranked fourth by his local paper in town where he is MP .
+Elected mayor, council chief executive and popstar Louis Tomlinson .
+One Direction singer grew up in the town and tried to buy football club .
+Miliband has been MP for Doncaster North since the 2005 general election .",43.07280267086431,3.7628917694091797,0.05199689045548439,11,65,14.774453163146973,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_20,"Labour leader ranked fourth by his local paper in town where he is MP .
+Elected mayor, council chief executive and popstar Louis Tomlinson .
+One Direction singer grew up in the town and tried to buy football club .
+Miliband has been MP for Doncaster North since the 2005 general election .","Labour leader ranked fourth by his local paper in town where he is MP .
+Elected mayor, council chief executive and popstar Louis Tomlinson .
+One Direction singer grew up in the town and tried to buy football club .
+Miliband has been MP for Doncaster North since the 2005 general election .",23.424575482923665,3.1537857055664062,0.09844589233398438,193,65,14.992339611053467,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_21,"A 10-year-old Michigan boy seemingly ran over his 9-year-old brother with a stolen car in the state's northern Lower Peninsula, authorities said .
+Deputies talked to the family at their home Sunday morning - and went back  after the 9-year-old got pinned underneath a car .
+The two boys went back to dealership a second time, swiped vehicles, and slammed them against one another .","A 10-year-old Michigan boy seemingly ran over his 9-year-old brother with a stolen car in the state's northern Lower Peninsula, authorities said .
+Deputies talked to the family at their home Sunday morning - and went back  after the 9-year-old got pinned underneath a car .
+The two boys went back to dealership a second time, swiped vehicles, and slammed them against one another .",57.83244517872575,4.057549953460693,0.05345293506979942,11,82,14.794921875,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_21,"A 10-year-old Michigan boy seemingly ran over his 9-year-old brother with a stolen car in the state's northern Lower Peninsula, authorities said .
+Deputies talked to the family at their home Sunday morning - and went back  after the 9-year-old got pinned underneath a car .
+The two boys went back to dealership a second time, swiped vehicles, and slammed them against one another .","A 10-year-old Michigan boy seemingly ran over his 9-year-old brother with a stolen car in the state's northern Lower Peninsula, authorities said .
+Deputies talked to the family at their home Sunday morning - and went back  after the 9-year-old got pinned underneath a car .
+The two boys went back to dealership a second time, swiped vehicles, and slammed them against one another .",17.537187319671855,2.864323616027832,0.09184039756655693,182,82,14.999106884002686,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_22,"Modern tracking technology might have helped solve the mystery of Malaysia Airlines Flight 370 .
+A year after MH370 vanished, airline tracking is still largely the same .
+Most airliners use ground radar instead of satellites; tracking over oceans is spotty, at best .","Modern tracking technology might have helped solve the mystery of Malaysia Airlines Flight 370 .
+A year after MH370 vanished, airline tracking is still largely the same .
+Most airliners use ground radar instead of satellites; tracking over oceans is spotty, at best .",28.46181015947548,3.3485631942749023,0.0512634813785553,11,55,14.762328147888184,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_22,"Modern tracking technology might have helped solve the mystery of Malaysia Airlines Flight 370 .
+A year after MH370 vanished, airline tracking is still largely the same .
+Most airliners use ground radar instead of satellites; tracking over oceans is spotty, at best .","Modern tracking technology might have helped solve the mystery of Malaysia Airlines Flight 370 .
+A year after MH370 vanished, airline tracking is still largely the same .
+Most airliners use ground radar instead of satellites; tracking over oceans is spotty, at best .",26.543306305159245,3.278777599334717,0.07775513827800751,187,55,14.97221565246582,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_23,"Social security has not updated the death records of 6.5 million people .
+Only 13 of those millions of people are actually getting benefits .
+The other active numbers could be used to report wages, open bank accounts, obtain credit cards or claim fraudulent tax refunds .
+Allows a huge vulnerability for fraud, said Sen. Ron Johnson said .
+The IRS estimated it paid out $5.8 billion in fraudulent tax refunds in 2013 due to identity theft .","Social security has not updated the death records of 6.5 million people .
+Only 13 of those millions of people are actually getting benefits .
+The other active numbers could be used to report wages, open bank accounts, obtain credit cards or claim fraudulent tax refunds .
+Allows a huge vulnerability for fraud, said Sen. Ron Johnson said .
+The IRS estimated it paid out $5.8 billion in fraudulent tax refunds in 2013 due to identity theft .",28.72932167806961,3.3579182624816895,0.054513219743967056,11,94,14.808568954467773,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_23,"Social security has not updated the death records of 6.5 million people .
+Only 13 of those millions of people are actually getting benefits .
+The other active numbers could be used to report wages, open bank accounts, obtain credit cards or claim fraudulent tax refunds .
+Allows a huge vulnerability for fraud, said Sen. Ron Johnson said .
+The IRS estimated it paid out $5.8 billion in fraudulent tax refunds in 2013 due to identity theft .","Social security has not updated the death records of 6.5 million people .
+Only 13 of those millions of people are actually getting benefits .
+The other active numbers could be used to report wages, open bank accounts, obtain credit cards or claim fraudulent tax refunds .
+Allows a huge vulnerability for fraud, said Sen. Ron Johnson said .
+The IRS estimated it paid out $5.8 billion in fraudulent tax refunds in 2013 due to identity theft .",10.305950756817733,2.332721471786499,0.0985485129058361,191,94,15.023983478546143,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_24,"Survey shows 25 per cent of Chinese men have hair-losing issues .
+Their combined bald patches covers 4,725 square kilometres .
+Young and middle-aged men form the majority of China's 'army of balds'","Survey shows 25 per cent of Chinese men have hair-losing issues .
+Their combined bald patches covers 4,725 square kilometres .
+Young and middle-aged men form the majority of China's 'army of balds'",58.88201960746848,4.075535774230957,0.04465904086828232,11,48,14.754034519195557,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_24,"Survey shows 25 per cent of Chinese men have hair-losing issues .
+Their combined bald patches covers 4,725 square kilometres .
+Young and middle-aged men form the majority of China's 'army of balds'","Survey shows 25 per cent of Chinese men have hair-losing issues .
+Their combined bald patches covers 4,725 square kilometres .
+Young and middle-aged men form the majority of China's 'army of balds'",26.018911348826748,3.2588236331939697,0.07727877423167229,186,48,14.963552474975586,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_25,"Sens. Cornyn and Klobuchar: Trafficking stealing kids' childhoods .
+Two bills introduced to combat problem passed Judiciary Committee, they say .","Sens. Cornyn and Klobuchar: Trafficking stealing kids' childhoods .
+Two bills introduced to combat problem passed Judiciary Committee, they say .",289.7586425329438,5.669048309326172,0.0459890216588974,11,31,14.733617305755615,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_25,"Sens. Cornyn and Klobuchar: Trafficking stealing kids' childhoods .
+Two bills introduced to combat problem passed Judiciary Committee, they say .","Sens. Cornyn and Klobuchar: Trafficking stealing kids' childhoods .
+Two bills introduced to combat problem passed Judiciary Committee, they say .",248.39657689947785,5.515026569366455,0.0759054683148861,190,31,14.947339057922363,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_26,"Steven McDonald and John Wright were part of 'industrial' crime network .
+Imported cannabis from Netherlands as part of seven-year conspiracy .
+Were caught when officers intercepted £1million drugs haul at Essex port .
+The pair admitted to drugs charges and were handed prison sentences .","Steven McDonald and John Wright were part of 'industrial' crime network .
+Imported cannabis from Netherlands as part of seven-year conspiracy .
+Were caught when officers intercepted £1million drugs haul at Essex port .
+The pair admitted to drugs charges and were handed prison sentences .",61.54150811905013,4.119711875915527,0.04536086693406105,11,53,14.760507106781006,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_26,"Steven McDonald and John Wright were part of 'industrial' crime network .
+Imported cannabis from Netherlands as part of seven-year conspiracy .
+Were caught when officers intercepted £1million drugs haul at Essex port .
+The pair admitted to drugs charges and were handed prison sentences .","Steven McDonald and John Wright were part of 'industrial' crime network .
+Imported cannabis from Netherlands as part of seven-year conspiracy .
+Were caught when officers intercepted £1million drugs haul at Essex port .
+The pair admitted to drugs charges and were handed prison sentences .",22.591952646041882,3.117593765258789,0.07756190747022629,193,53,14.976791381835938,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_27,"Steven Rollett, 35, disappeared while snowboarding off-piste in Meribel .
+Body was found three weeks later after apparently dying of hypothermia .
+His wife Nicola, who is 30 weeks pregnant, said: 'He was my whole world'","Steven Rollett, 35, disappeared while snowboarding off-piste in Meribel .
+Body was found three weeks later after apparently dying of hypothermia .
+His wife Nicola, who is 30 weeks pregnant, said: 'He was my whole world'",35.3124870058328,3.564236640930176,0.05071393772959709,11,55,14.762328147888184,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_27,"Steven Rollett, 35, disappeared while snowboarding off-piste in Meribel .
+Body was found three weeks later after apparently dying of hypothermia .
+His wife Nicola, who is 30 weeks pregnant, said: 'He was my whole world'","Steven Rollett, 35, disappeared while snowboarding off-piste in Meribel .
+Body was found three weeks later after apparently dying of hypothermia .
+His wife Nicola, who is 30 weeks pregnant, said: 'He was my whole world'",12.240810890815213,2.5047755241394043,0.07730146497488022,189,55,14.974855422973633,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_28,"Natasa Vukotic publicly remembered her teenage daughter for the first time .
+An open funeral will be held for the 17-year-old daughter on Thursday .
+Masa died after being stabbed at a Melbourne park five minutes from her home .
+Sean Price, 31, has been charged with her brutal murder .
+Hundreds of flowers, stuffed toys, cards and candles have also been left at the scene of the tragedy by friends and strangers alike .","Natasa Vukotic publicly remembered her teenage daughter for the first time .
+An open funeral will be held for the 17-year-old daughter on Thursday .
+Masa died after being stabbed at a Melbourne park five minutes from her home .
+Sean Price, 31, has been charged with her brutal murder .
+Hundreds of flowers, stuffed toys, cards and candles have also been left at the scene of the tragedy by friends and strangers alike .",27.83821777576464,3.3264098167419434,0.053947530686855316,11,89,14.803162574768066,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_28,"Natasa Vukotic publicly remembered her teenage daughter for the first time .
+An open funeral will be held for the 17-year-old daughter on Thursday .
+Masa died after being stabbed at a Melbourne park five minutes from her home .
+Sean Price, 31, has been charged with her brutal murder .
+Hundreds of flowers, stuffed toys, cards and candles have also been left at the scene of the tragedy by friends and strangers alike .","Natasa Vukotic publicly remembered her teenage daughter for the first time .
+An open funeral will be held for the 17-year-old daughter on Thursday .
+Masa died after being stabbed at a Melbourne park five minutes from her home .
+Sean Price, 31, has been charged with her brutal murder .
+Hundreds of flowers, stuffed toys, cards and candles have also been left at the scene of the tragedy by friends and strangers alike .",14.126216918365511,2.6480324268341064,0.09795265644788742,194,89,15.02134370803833,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_29,"The movie website published a story on Tuesday titled 'The Year Of Ethnic Castings - About Time Or Too Much Of Good Thing'
+Deadline's co-editor Nellie Andreeva wrote the article about a surge in diversity on TV and whether it was sustainable .
+On Sunday, co-editor Mike Fleming Jr apologized for the 'insensitive' article in an interview, saying the same mistake would not be made again .
+Fleming said the mistake has been dealt with 'internally'
+Andreeva still has not commented on her controversial article .","The movie website published a story on Tuesday titled 'The Year Of Ethnic Castings - About Time Or Too Much Of Good Thing'
+Deadline's co-editor Nellie Andreeva wrote the article about a surge in diversity on TV and whether it was sustainable .
+On Sunday, co-editor Mike Fleming Jr apologized for the 'insensitive' article in an interview, saying the same mistake would not be made again .
+Fleming said the mistake has been dealt with 'internally'
+Andreeva still has not commented on her controversial article .",50.48781140599272,3.921731948852539,0.056131456047296524,11,108,14.82621955871582,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_29,"The movie website published a story on Tuesday titled 'The Year Of Ethnic Castings - About Time Or Too Much Of Good Thing'
+Deadline's co-editor Nellie Andreeva wrote the article about a surge in diversity on TV and whether it was sustainable .
+On Sunday, co-editor Mike Fleming Jr apologized for the 'insensitive' article in an interview, saying the same mistake would not be made again .
+Fleming said the mistake has been dealt with 'internally'
+Andreeva still has not commented on her controversial article .","The movie website published a story on Tuesday titled 'The Year Of Ethnic Castings - About Time Or Too Much Of Good Thing'
+Deadline's co-editor Nellie Andreeva wrote the article about a surge in diversity on TV and whether it was sustainable .
+On Sunday, co-editor Mike Fleming Jr apologized for the 'insensitive' article in an interview, saying the same mistake would not be made again .
+Fleming said the mistake has been dealt with 'internally'
+Andreeva still has not commented on her controversial article .",9.74975294063566,2.2772419452667236,0.0975380502641201,169,108,15.013777256011963,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_30,"Andy Carroll and fiancee Billi Mucklow are soon to parent their first child .
+The West Ham striker posed for a picture showing off Mucklow's bump .
+Carroll will miss the rest of the season whilst recovering from knee surgery .","Andy Carroll and fiancee Billi Mucklow are soon to parent their first child .
+The West Ham striker posed for a picture showing off Mucklow's bump .
+Carroll will miss the rest of the season whilst recovering from knee surgery .",39.34953506700035,3.6724841594696045,0.04468890279531479,11,49,14.754880428314209,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_30,"Andy Carroll and fiancee Billi Mucklow are soon to parent their first child .
+The West Ham striker posed for a picture showing off Mucklow's bump .
+Carroll will miss the rest of the season whilst recovering from knee surgery .","Andy Carroll and fiancee Billi Mucklow are soon to parent their first child .
+The West Ham striker posed for a picture showing off Mucklow's bump .
+Carroll will miss the rest of the season whilst recovering from knee surgery .",12.253714258885825,2.505829095840454,0.07710862532258034,184,49,14.962103843688965,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_31,"Tony Douglas will head up MoD's equipment programme from September .
+Takes over from Bernard Gray, and will be paid 25 per cent more than him .
+Pay packet is triple brigadier's salary and 15 times that of serving soldier .","Tony Douglas will head up MoD's equipment programme from September .
+Takes over from Bernard Gray, and will be paid 25 per cent more than him .
+Pay packet is triple brigadier's salary and 15 times that of serving soldier .",67.58139025380765,4.213332653045654,0.04503069818019867,11,51,14.757901668548584,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_31,"Tony Douglas will head up MoD's equipment programme from September .
+Takes over from Bernard Gray, and will be paid 25 per cent more than him .
+Pay packet is triple brigadier's salary and 15 times that of serving soldier .","Tony Douglas will head up MoD's equipment programme from September .
+Takes over from Bernard Gray, and will be paid 25 per cent more than him .
+Pay packet is triple brigadier's salary and 15 times that of serving soldier .",22.371959161235026,3.1078083515167236,0.09867377951741219,214,51,15.000572681427002,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_32,"The leaflets were dropped in a canister by F-15 fighter jet last week .
+Gruesome drawing shows 7 men being lined up for meat grinder .
+Sign above them reads 'Daesh Recruiting Office', Daesh is Arabic for ISIS .
+The 60,000 pamphlets fell over Raqqa, where ISIS is 'losing momentum'","The leaflets were dropped in a canister by F-15 fighter jet last week .
+Gruesome drawing shows 7 men being lined up for meat grinder .
+Sign above them reads 'Daesh Recruiting Office', Daesh is Arabic for ISIS .
+The 60,000 pamphlets fell over Raqqa, where ISIS is 'losing momentum'",55.79589956743977,4.021700382232666,0.05239987000823021,11,73,14.783514976501465,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_32,"The leaflets were dropped in a canister by F-15 fighter jet last week .
+Gruesome drawing shows 7 men being lined up for meat grinder .
+Sign above them reads 'Daesh Recruiting Office', Daesh is Arabic for ISIS .
+The 60,000 pamphlets fell over Raqqa, where ISIS is 'losing momentum'","The leaflets were dropped in a canister by F-15 fighter jet last week .
+Gruesome drawing shows 7 men being lined up for meat grinder .
+Sign above them reads 'Daesh Recruiting Office', Daesh is Arabic for ISIS .
+The 60,000 pamphlets fell over Raqqa, where ISIS is 'losing momentum'",24.125359297335343,3.1832635402679443,0.07816636934876442,182,73,14.988251686096191,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_33,"Surgery fixed fracture to zygomatic arch of OKC Thunder guard's  cheek .
+He was hurt when teammate Andre Roberson kneed him in the face .
+Zygomatic arch bone separates the eye socket from the sinuses .
+The procedure was needed because there are bacteria in the sinuses .","Surgery fixed fracture to zygomatic arch of OKC Thunder guard's  cheek .
+He was hurt when teammate Andre Roberson kneed him in the face .
+Zygomatic arch bone separates the eye socket from the sinuses .
+The procedure was needed because there are bacteria in the sinuses .",65.20157066880441,4.177483558654785,0.0511137880384922,11,60,14.768800735473633,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_33,"Surgery fixed fracture to zygomatic arch of OKC Thunder guard's  cheek .
+He was hurt when teammate Andre Roberson kneed him in the face .
+Zygomatic arch bone separates the eye socket from the sinuses .
+The procedure was needed because there are bacteria in the sinuses .","Surgery fixed fracture to zygomatic arch of OKC Thunder guard's  cheek .
+He was hurt when teammate Andre Roberson kneed him in the face .
+Zygomatic arch bone separates the eye socket from the sinuses .
+The procedure was needed because there are bacteria in the sinuses .",23.42562545900737,3.1538305282592773,0.07716554403305054,182,60,14.97221565246582,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_34,"Adam Ali is currently serving a seven year sentence at Featherstone Prison .
+He was jailed last June for a robbery where a van driver was taken hostage .
+But last month Ali posted pictures of him with other convicts in his cell .
+Bosses are now investigating the use of Facebook which is banned in jail .","Adam Ali is currently serving a seven year sentence at Featherstone Prison .
+He was jailed last June for a robbery where a van driver was taken hostage .
+But last month Ali posted pictures of him with other convicts in his cell .
+Bosses are now investigating the use of Facebook which is banned in jail .",49.126925843339684,3.894407272338867,0.051675181835889816,11,65,14.774453163146973,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_34,"Adam Ali is currently serving a seven year sentence at Featherstone Prison .
+He was jailed last June for a robbery where a van driver was taken hostage .
+But last month Ali posted pictures of him with other convicts in his cell .
+Bosses are now investigating the use of Facebook which is banned in jail .","Adam Ali is currently serving a seven year sentence at Featherstone Prison .
+He was jailed last June for a robbery where a van driver was taken hostage .
+But last month Ali posted pictures of him with other convicts in his cell .
+Bosses are now investigating the use of Facebook which is banned in jail .",14.511553366264671,2.674945116043091,0.07751347124576569,174,65,14.968440055847168,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_35,"New York City and Orlando City face each other in their first MLS match .
+A sell-out crowd of 62,000 will witness the match at Citrus Bowl .
+The match marks the culmination four years of hard work for Orlando City .
+David Villa and Kaka are both expected to start the match in Florida .","New York City and Orlando City face each other in their first MLS match .
+A sell-out crowd of 62,000 will witness the match at Citrus Bowl .
+The match marks the culmination four years of hard work for Orlando City .
+David Villa and Kaka are both expected to start the match in Florida .",26.36598412941497,3.2720746994018555,0.051453493535518646,11,65,14.774453163146973,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_35,"New York City and Orlando City face each other in their first MLS match .
+A sell-out crowd of 62,000 will witness the match at Citrus Bowl .
+The match marks the culmination four years of hard work for Orlando City .
+David Villa and Kaka are both expected to start the match in Florida .","New York City and Orlando City face each other in their first MLS match .
+A sell-out crowd of 62,000 will witness the match at Citrus Bowl .
+The match marks the culmination four years of hard work for Orlando City .
+David Villa and Kaka are both expected to start the match in Florida .",9.748558209409861,2.2771193981170654,0.07762574777007103,181,65,14.976791381835938,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_36,"James Ward fought back from two sets down against John Isner .
+He dug out a sensational fightback to win 6-7 (4/7) 5-7 6-3 7-6 (7/3) 15-13 .
+Great Britain lead 2-0 against America in Davis Cup first-round clash .","James Ward fought back from two sets down against John Isner .
+He dug out a sensational fightback to win 6-7 (4/7) 5-7 6-3 7-6 (7/3) 15-13 .
+Great Britain lead 2-0 against America in Davis Cup first-round clash .",13.994457866804112,2.6386613845825195,0.05238543450832367,11,72,14.782745361328125,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_36,"James Ward fought back from two sets down against John Isner .
+He dug out a sensational fightback to win 6-7 (4/7) 5-7 6-3 7-6 (7/3) 15-13 .
+Great Britain lead 2-0 against America in Davis Cup first-round clash .","James Ward fought back from two sets down against John Isner .
+He dug out a sensational fightback to win 6-7 (4/7) 5-7 6-3 7-6 (7/3) 15-13 .
+Great Britain lead 2-0 against America in Davis Cup first-round clash .",6.438899345492087,1.8623576164245605,0.09764363244175911,186,72,14.992339611053467,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_37,"Scotland have lost all four matches so far in RBS 6 Nations .
+Tommy Seymour insists poor showing is not due to mental weakness .
+Scotland end their campaign against Ireland at Murrayfield on Saturday .","Scotland have lost all four matches so far in RBS 6 Nations .
+Tommy Seymour insists poor showing is not due to mental weakness .
+Scotland end their campaign against Ireland at Murrayfield on Saturday .",38.49750828044297,3.6505935192108154,0.04402809962630272,11,40,14.745522022247314,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_37,"Scotland have lost all four matches so far in RBS 6 Nations .
+Tommy Seymour insists poor showing is not due to mental weakness .
+Scotland end their campaign against Ireland at Murrayfield on Saturday .","Scotland have lost all four matches so far in RBS 6 Nations .
+Tommy Seymour insists poor showing is not due to mental weakness .
+Scotland end their campaign against Ireland at Murrayfield on Saturday .",21.043059228480907,3.0465707778930664,0.07537134364247322,169,40,14.933464050292969,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_38,"The 33-year-old was glamorous in navy as she arrived at Cheltenham .
+Zara has long had a penchant for racing and is a regular racegoer .
+She was all smiles as she joined friends in a box overlooking the course .
+Wore a stunning custom-made coat by Irish designer Paul Costelloe .
+Was later joined by England rugby star husband Mike Tindall, 36 .","The 33-year-old was glamorous in navy as she arrived at Cheltenham .
+Zara has long had a penchant for racing and is a regular racegoer .
+She was all smiles as she joined friends in a box overlooking the course .
+Wore a stunning custom-made coat by Irish designer Paul Costelloe .
+Was later joined by England rugby star husband Mike Tindall, 36 .",28.706069837128904,3.3571085929870605,0.053451571613550186,11,83,14.795496940612793,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_38,"The 33-year-old was glamorous in navy as she arrived at Cheltenham .
+Zara has long had a penchant for racing and is a regular racegoer .
+She was all smiles as she joined friends in a box overlooking the course .
+Wore a stunning custom-made coat by Irish designer Paul Costelloe .
+Was later joined by England rugby star husband Mike Tindall, 36 .","The 33-year-old was glamorous in navy as she arrived at Cheltenham .
+Zara has long had a penchant for racing and is a regular racegoer .
+She was all smiles as she joined friends in a box overlooking the course .
+Wore a stunning custom-made coat by Irish designer Paul Costelloe .
+Was later joined by England rugby star husband Mike Tindall, 36 .",17.680262797369075,2.8724489212036133,0.09817836061120033,182,83,15.000572681427002,2,0.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_39,"State law prohibits booze when it comes to 'sexually explicit films'
+Apparently at least two theaters have been ordered to comply with the restrictions - leaving many moviegoers up in arms .
+Dave Corkill, a theater owner in Idaho, agrees the law is flawed .
+He says for many customers sitting down in front of a movie with a bottle of wine is 'part of the experience'","State law prohibits booze when it comes to 'sexually explicit films'
+Apparently at least two theaters have been ordered to comply with the restrictions - leaving many moviegoers up in arms .
+Dave Corkill, a theater owner in Idaho, agrees the law is flawed .
+He says for many customers sitting down in front of a movie with a bottle of wine is 'part of the experience'",53.455149419957785,3.9788429737091064,0.05299888178706169,11,77,14.789217948913574,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_39,"State law prohibits booze when it comes to 'sexually explicit films'
+Apparently at least two theaters have been ordered to comply with the restrictions - leaving many moviegoers up in arms .
+Dave Corkill, a theater owner in Idaho, agrees the law is flawed .
+He says for many customers sitting down in front of a movie with a bottle of wine is 'part of the experience'","State law prohibits booze when it comes to 'sexually explicit films'
+Apparently at least two theaters have been ordered to comply with the restrictions - leaving many moviegoers up in arms .
+Dave Corkill, a theater owner in Idaho, agrees the law is flawed .
+He says for many customers sitting down in front of a movie with a bottle of wine is 'part of the experience'",12.67637274775468,2.5397398471832275,0.07898715510964394,174,77,14.984105110168457,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_40,"Barrister expected to make a series of appearances in run-up to polling day .
+Speaks of her husband's regret at not seeing enough of their sons .
+She said the attacks on the Labour leader were going to get worse .","Barrister expected to make a series of appearances in run-up to polling day .
+Speaks of her husband's regret at not seeing enough of their sons .
+She said the attacks on the Labour leader were going to get worse .",73.80957011141481,4.301488399505615,0.04430078715085983,11,46,14.752214908599854,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_40,"Barrister expected to make a series of appearances in run-up to polling day .
+Speaks of her husband's regret at not seeing enough of their sons .
+She said the attacks on the Labour leader were going to get worse .","Barrister expected to make a series of appearances in run-up to polling day .
+Speaks of her husband's regret at not seeing enough of their sons .
+She said the attacks on the Labour leader were going to get worse .",16.23183488180535,2.7869744300842285,0.07633314654231071,173,46,14.94552230834961,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_41,"One jumped from upper level just 75 yards away from other .
+Witness accounts suggest that the incidents are unrelated .
+Both bodies were recovered from the Hudson River yesterday .","One jumped from upper level just 75 yards away from other .
+Witness accounts suggest that the incidents are unrelated .
+Both bodies were recovered from the Hudson River yesterday .",181.12817353370036,5.199204921722412,0.04552203789353371,11,33,14.736257076263428,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_41,"One jumped from upper level just 75 yards away from other .
+Witness accounts suggest that the incidents are unrelated .
+Both bodies were recovered from the Hudson River yesterday .","One jumped from upper level just 75 yards away from other .
+Witness accounts suggest that the incidents are unrelated .
+Both bodies were recovered from the Hudson River yesterday .",42.09532082426919,3.739936590194702,0.07540268823504448,180,33,14.937896728515625,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_42,"New York City FC ace David Villa has provided backing vocals for anthem .
+Villa's New York City FC face Orlando City in season opener on Sunday .
+Frank Lampard will join up with new team-mates in the summer .","New York City FC ace David Villa has provided backing vocals for anthem .
+Villa's New York City FC face Orlando City in season opener on Sunday .
+Frank Lampard will join up with new team-mates in the summer .",114.10120517350683,4.737085819244385,0.04447178542613983,11,45,14.75020170211792,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_42,"New York City FC ace David Villa has provided backing vocals for anthem .
+Villa's New York City FC face Orlando City in season opener on Sunday .
+Frank Lampard will join up with new team-mates in the summer .","New York City FC ace David Villa has provided backing vocals for anthem .
+Villa's New York City FC face Orlando City in season opener on Sunday .
+Frank Lampard will join up with new team-mates in the summer .",20.244025376413063,3.007859706878662,0.07664299011230469,184,45,14.956509590148926,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_43,"Geoff Parling has overcome concussion and knee injuries to take his place .
+Parling will pack down with Courtney Lawes at lock against France .
+The Leicester lock has been recalled ahead of Dave Attwood .","Geoff Parling has overcome concussion and knee injuries to take his place .
+Parling will pack down with Courtney Lawes at lock against France .
+The Leicester lock has been recalled ahead of Dave Attwood .",56.18296333023951,4.028613567352295,0.04399215802550316,11,41,14.745742321014404,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_43,"Geoff Parling has overcome concussion and knee injuries to take his place .
+Parling will pack down with Courtney Lawes at lock against France .
+The Leicester lock has been recalled ahead of Dave Attwood .","Geoff Parling has overcome concussion and knee injuries to take his place .
+Parling will pack down with Courtney Lawes at lock against France .
+The Leicester lock has been recalled ahead of Dave Attwood .",30.574169705392162,3.4201555252075195,0.07649213820695877,188,41,14.956509590148926,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_44,"Two jewellery store ram raids have taken place in Canberra within 24 hours .
+Footage of the first raid of Kippax Fair shopping centre has emerged .
+The thieves can be seen driving into the store and ransacking the contents .
+Another robbery was committed in Gungahlin Village just a day later .
+Police are investigating a link between the two incidents .","Two jewellery store ram raids have taken place in Canberra within 24 hours .
+Footage of the first raid of Kippax Fair shopping centre has emerged .
+The thieves can be seen driving into the store and ransacking the contents .
+Another robbery was committed in Gungahlin Village just a day later .
+Police are investigating a link between the two incidents .",23.897195988059156,3.1737611293792725,0.052221134305000305,11,73,14.783514976501465,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_44,"Two jewellery store ram raids have taken place in Canberra within 24 hours .
+Footage of the first raid of Kippax Fair shopping centre has emerged .
+The thieves can be seen driving into the store and ransacking the contents .
+Another robbery was committed in Gungahlin Village just a day later .
+Police are investigating a link between the two incidents .","Two jewellery store ram raids have taken place in Canberra within 24 hours .
+Footage of the first raid of Kippax Fair shopping centre has emerged .
+The thieves can be seen driving into the store and ransacking the contents .
+Another robbery was committed in Gungahlin Village just a day later .
+Police are investigating a link between the two incidents .",8.708908406335842,2.16434645652771,0.07741639018058777,171,73,14.974855422973633,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_45,"Stores like Argos have transformed their shops with space-age technology .
+Face-to-face contact has been replaced with self-service checkouts .
+The older generation are the ones who have the most money to spend .
+Retailers are alienating their older customers with the constant changes .","Stores like Argos have transformed their shops with space-age technology .
+Face-to-face contact has been replaced with self-service checkouts .
+The older generation are the ones who have the most money to spend .
+Retailers are alienating their older customers with the constant changes .",35.06826233714153,3.5572965145111084,0.04508846625685692,11,53,14.760507106781006,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_45,"Stores like Argos have transformed their shops with space-age technology .
+Face-to-face contact has been replaced with self-service checkouts .
+The older generation are the ones who have the most money to spend .
+Retailers are alienating their older customers with the constant changes .","Stores like Argos have transformed their shops with space-age technology .
+Face-to-face contact has been replaced with self-service checkouts .
+The older generation are the ones who have the most money to spend .
+Retailers are alienating their older customers with the constant changes .",23.85533870998537,3.1720080375671387,0.07786291465163231,196,53,14.980507850646973,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_46,"In last couple of years, beards have become a must-have male accessory .
+Some men like David Beckham and Brad Pitt fail to pull off the look .
+Others like Ashton Kutcher and Robert Pattinson benefit from some fuzz .
+FEMAIL looks at the best (and worst) beards in show business .","In last couple of years, beards have become a must-have male accessory .
+Some men like David Beckham and Brad Pitt fail to pull off the look .
+Others like Ashton Kutcher and Robert Pattinson benefit from some fuzz .
+FEMAIL looks at the best (and worst) beards in show business .",47.44362345065564,3.85954213142395,0.05145236477255821,11,62,14.770620346069336,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_46,"In last couple of years, beards have become a must-have male accessory .
+Some men like David Beckham and Brad Pitt fail to pull off the look .
+Others like Ashton Kutcher and Robert Pattinson benefit from some fuzz .
+FEMAIL looks at the best (and worst) beards in show business .","In last couple of years, beards have become a must-have male accessory .
+Some men like David Beckham and Brad Pitt fail to pull off the look .
+Others like Ashton Kutcher and Robert Pattinson benefit from some fuzz .
+FEMAIL looks at the best (and worst) beards in show business .",42.14314085727555,3.741071939468384,0.07873852178454399,187,62,14.980507850646973,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_47,"Travelzoo found that 60% of British women are open to idea of solo travel .
+Those surveyed between 35 and 44 were motivated to 'find themselves'
+Some of the most popular destinations include: France, Spain and Canada .","Travelzoo found that 60% of British women are open to idea of solo travel .
+Those surveyed between 35 and 44 were motivated to 'find themselves'
+Some of the most popular destinations include: France, Spain and Canada .",45.01736574490341,3.8070483207702637,0.0449368916451931,11,51,14.757901668548584,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_47,"Travelzoo found that 60% of British women are open to idea of solo travel .
+Those surveyed between 35 and 44 were motivated to 'find themselves'
+Some of the most popular destinations include: France, Spain and Canada .","Travelzoo found that 60% of British women are open to idea of solo travel .
+Those surveyed between 35 and 44 were motivated to 'find themselves'
+Some of the most popular destinations include: France, Spain and Canada .",11.190119424379864,2.4150311946868896,0.07746867835521698,187,51,14.967756271362305,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_48,"Israel Institute of Technology researchers studied human retinas .
+They looked at why cells in our retinas are wired the wrong way round .
+Light travels through a mass of neurons before it reaches the 'back'
+The research suggests the structure appears to enhance our vision .","Israel Institute of Technology researchers studied human retinas .
+They looked at why cells in our retinas are wired the wrong way round .
+Light travels through a mass of neurons before it reaches the 'back'
+The research suggests the structure appears to enhance our vision .",58.09061327975849,4.062004089355469,0.04502854496240616,11,51,14.757901668548584,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_48,"Israel Institute of Technology researchers studied human retinas .
+They looked at why cells in our retinas are wired the wrong way round .
+Light travels through a mass of neurons before it reaches the 'back'
+The research suggests the structure appears to enhance our vision .","Israel Institute of Technology researchers studied human retinas .
+They looked at why cells in our retinas are wired the wrong way round .
+Light travels through a mass of neurons before it reaches the 'back'
+The research suggests the structure appears to enhance our vision .",5.161937549672023,1.6413120031356812,0.07583362981677055,166,51,14.943016052246094,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_49,"Mark Healey, 33, was at big wave surfing spot Mavericks in California .
+When the part-time Hollywood stuntman saw the wave coming he turned to his friends and said he was going to jump .
+His friends held on hard to the railing of the boat, which remained upright .","Mark Healey, 33, was at big wave surfing spot Mavericks in California .
+When the part-time Hollywood stuntman saw the wave coming he turned to his friends and said he was going to jump .
+His friends held on hard to the railing of the boat, which remained upright .",49.36974408060024,3.8993377685546875,0.05122395232319832,11,58,14.76616096496582,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_49,"Mark Healey, 33, was at big wave surfing spot Mavericks in California .
+When the part-time Hollywood stuntman saw the wave coming he turned to his friends and said he was going to jump .
+His friends held on hard to the railing of the boat, which remained upright .","Mark Healey, 33, was at big wave surfing spot Mavericks in California .
+When the part-time Hollywood stuntman saw the wave coming he turned to his friends and said he was going to jump .
+His friends held on hard to the railing of the boat, which remained upright .",17.78907286700774,2.878584384918213,0.07822773605585098,191,58,14.980507850646973,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_50,"Race car driver Larry Dixon was involved in a horrific crash Saturday afternoon .
+Dixon was completing his qualifying run at the at the Amalie Motor Oil NHRA Gatornationals at Auto Plus Raceway in Gainesville, Florida .
+Dixon's car, traveling at 280mph, broke in half and then launched 30 feet in the air .
+Somehow Dixon was able to walk out of the car with no major injuries after the crash .","Race car driver Larry Dixon was involved in a horrific crash Saturday afternoon .
+Dixon was completing his qualifying run at the at the Amalie Motor Oil NHRA Gatornationals at Auto Plus Raceway in Gainesville, Florida .
+Dixon's car, traveling at 280mph, broke in half and then launched 30 feet in the air .
+Somehow Dixon was able to walk out of the car with no major injuries after the crash .",12.734800779109053,2.5443384647369385,0.05431736633181572,11,92,14.807241439819336,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_50,"Race car driver Larry Dixon was involved in a horrific crash Saturday afternoon .
+Dixon was completing his qualifying run at the at the Amalie Motor Oil NHRA Gatornationals at Auto Plus Raceway in Gainesville, Florida .
+Dixon's car, traveling at 280mph, broke in half and then launched 30 feet in the air .
+Somehow Dixon was able to walk out of the car with no major injuries after the crash .","Race car driver Larry Dixon was involved in a horrific crash Saturday afternoon .
+Dixon was completing his qualifying run at the at the Amalie Motor Oil NHRA Gatornationals at Auto Plus Raceway in Gainesville, Florida .
+Dixon's car, traveling at 280mph, broke in half and then launched 30 feet in the air .
+Somehow Dixon was able to walk out of the car with no major injuries after the crash .",3.0478735069524974,1.1144441366195679,0.09723101556301117,187,92,15.017038822174072,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_51,"More than a dozen offenders committed terrorism while they were on bail .
+Shock figures obtained by MailOnline reveal crime on bail every 5 minutes .
+Nearly 350,000 offences were committed on bail in just three years .
+MP calls for suspects to be tagged and placed on 24-hour house arrest .
+One in nine murder and manslaughter victims are killed by thugs on bail .","More than a dozen offenders committed terrorism while they were on bail .
+Shock figures obtained by MailOnline reveal crime on bail every 5 minutes .
+Nearly 350,000 offences were committed on bail in just three years .
+MP calls for suspects to be tagged and placed on 24-hour house arrest .
+One in nine murder and manslaughter victims are killed by thugs on bail .",43.67150056211404,3.776695728302002,0.052860718220472336,11,78,14.790775299072266,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_51,"More than a dozen offenders committed terrorism while they were on bail .
+Shock figures obtained by MailOnline reveal crime on bail every 5 minutes .
+Nearly 350,000 offences were committed on bail in just three years .
+MP calls for suspects to be tagged and placed on 24-hour house arrest .
+One in nine murder and manslaughter victims are killed by thugs on bail .","More than a dozen offenders committed terrorism while they were on bail .
+Shock figures obtained by MailOnline reveal crime on bail every 5 minutes .
+Nearly 350,000 offences were committed on bail in just three years .
+MP calls for suspects to be tagged and placed on 24-hour house arrest .
+One in nine murder and manslaughter victims are killed by thugs on bail .",22.495281333270707,3.1133055686950684,0.07772645354270935,172,78,14.982521057128906,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_52,"A truck crashed into a highway bridge under construction along Interstate 35 in Salado on Thursday morning .
+Texas Department of Transportation said there were three signs before overpass stating clearance height as 13ft 6in .
+Trucks carrying loads higher than 14 feet must have a permit for an oversized load to travel on Texas roads .
+New technology at the Department of Motor Vehicles then determines a safe route for the driver to take .
+But Lares Trucking, which owns the truck that crashed, said driver was not aware bridge could not be safely passed .","A truck crashed into a highway bridge under construction along Interstate 35 in Salado on Thursday morning .
+Texas Department of Transportation said there were three signs before overpass stating clearance height as 13ft 6in .
+Trucks carrying loads higher than 14 feet must have a permit for an oversized load to travel on Texas roads .
+New technology at the Department of Motor Vehicles then determines a safe route for the driver to take .
+But Lares Trucking, which owns the truck that crashed, said driver was not aware bridge could not be safely passed .",33.95295924784151,3.5249760150909424,0.055948421359062195,11,113,14.831940650939941,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_52,"A truck crashed into a highway bridge under construction along Interstate 35 in Salado on Thursday morning .
+Texas Department of Transportation said there were three signs before overpass stating clearance height as 13ft 6in .
+Trucks carrying loads higher than 14 feet must have a permit for an oversized load to travel on Texas roads .
+New technology at the Department of Motor Vehicles then determines a safe route for the driver to take .
+But Lares Trucking, which owns the truck that crashed, said driver was not aware bridge could not be safely passed .","A truck crashed into a highway bridge under construction along Interstate 35 in Salado on Thursday morning .
+Texas Department of Transportation said there were three signs before overpass stating clearance height as 13ft 6in .
+Trucks carrying loads higher than 14 feet must have a permit for an oversized load to travel on Texas roads .
+New technology at the Department of Motor Vehicles then determines a safe route for the driver to take .
+But Lares Trucking, which owns the truck that crashed, said driver was not aware bridge could not be safely passed .",23.531747518988595,3.1583504676818848,0.09863129258155823,180,113,15.033504962921143,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_53,"England manager Roy Hodgson's current deal runs until next summer .
+But Hodgson wants a contract extension until at least 2018 .
+Hodgson wants to have a second crack at taking England to a World Cup .
+The England boss feels he has unfinished business after Brazil .","England manager Roy Hodgson's current deal runs until next summer .
+But Hodgson wants a contract extension until at least 2018 .
+Hodgson wants to have a second crack at taking England to a World Cup .
+The England boss feels he has unfinished business after Brazil .",19.547557112148212,2.9728503227233887,0.05084777995944023,11,58,14.76616096496582,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_53,"England manager Roy Hodgson's current deal runs until next summer .
+But Hodgson wants a contract extension until at least 2018 .
+Hodgson wants to have a second crack at taking England to a World Cup .
+The England boss feels he has unfinished business after Brazil .","England manager Roy Hodgson's current deal runs until next summer .
+But Hodgson wants a contract extension until at least 2018 .
+Hodgson wants to have a second crack at taking England to a World Cup .
+The England boss feels he has unfinished business after Brazil .",11.459296117683309,2.4388012886047363,0.0767534151673317,173,58,14.959465980529785,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_54,"Kathleen Ferrier from Circular San Diego spoke about Junniper Avang .
+The little girl was in a stroller being pushed by her father when she died .
+An SUV hit the pair as they crossed the road while her mother watched .
+Ferrier struggled to compose herself at the beginning of her speech .
+She told council members: 'I'm having trouble this morning. (I have a) 9- and an 11-year-old and this really hits home'","Kathleen Ferrier from Circular San Diego spoke about Junniper Avang .
+The little girl was in a stroller being pushed by her father when she died .
+An SUV hit the pair as they crossed the road while her mother watched .
+Ferrier struggled to compose herself at the beginning of her speech .
+She told council members: 'I'm having trouble this morning. (I have a) 9- and an 11-year-old and this really hits home'",44.886207018340485,3.8041305541992188,0.05479057878255844,11,97,14.812148094177246,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_54,"Kathleen Ferrier from Circular San Diego spoke about Junniper Avang .
+The little girl was in a stroller being pushed by her father when she died .
+An SUV hit the pair as they crossed the road while her mother watched .
+Ferrier struggled to compose herself at the beginning of her speech .
+She told council members: 'I'm having trouble this morning. (I have a) 9- and an 11-year-old and this really hits home'","Kathleen Ferrier from Circular San Diego spoke about Junniper Avang .
+The little girl was in a stroller being pushed by her father when she died .
+An SUV hit the pair as they crossed the road while her mother watched .
+Ferrier struggled to compose herself at the beginning of her speech .
+She told council members: 'I'm having trouble this morning. (I have a) 9- and an 11-year-old and this really hits home'",11.557590367315777,2.4473423957824707,0.09231330826878548,175,97,15.008805751800537,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_55,"An Aboriginal girl, 7, was raped by a man, 29, near Alice Springs .
+The NT police released two sentences about the man's arrest to the public .
+However NT chief minister Adam Giles accused the the media of ignoring the incident because the victim was not 'a blonde-haired, blue-eyed girl'
+Opposition Leader Delia Lawrie has called this accusation 'heinous'
+Lawrie pointed out that the media was not provided with any details .","An Aboriginal girl, 7, was raped by a man, 29, near Alice Springs .
+The NT police released two sentences about the man's arrest to the public .
+However NT chief minister Adam Giles accused the the media of ignoring the incident because the victim was not 'a blonde-haired, blue-eyed girl'
+Opposition Leader Delia Lawrie has called this accusation 'heinous'
+Lawrie pointed out that the media was not provided with any details .",40.43323903057424,3.6996521949768066,0.05444060638546944,11,93,14.807621955871582,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_55,"An Aboriginal girl, 7, was raped by a man, 29, near Alice Springs .
+The NT police released two sentences about the man's arrest to the public .
+However NT chief minister Adam Giles accused the the media of ignoring the incident because the victim was not 'a blonde-haired, blue-eyed girl'
+Opposition Leader Delia Lawrie has called this accusation 'heinous'
+Lawrie pointed out that the media was not provided with any details .","An Aboriginal girl, 7, was raped by a man, 29, near Alice Springs .
+The NT police released two sentences about the man's arrest to the public .
+However NT chief minister Adam Giles accused the the media of ignoring the incident because the victim was not 'a blonde-haired, blue-eyed girl'
+Opposition Leader Delia Lawrie has called this accusation 'heinous'
+Lawrie pointed out that the media was not provided with any details .",15.680748924997596,2.7524337768554688,0.09800571948289871,169,93,14.996486186981201,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_56,"Thefts took place over the past ten years but only came to light recently .
+Feared critic noticed gaps in collection at home in Wimbledon, London .
+He has not reported the matter to police - but slammed friends' 'betrayal'
+The 84-year-old does, however, confess to stealing books in return .","Thefts took place over the past ten years but only came to light recently .
+Feared critic noticed gaps in collection at home in Wimbledon, London .
+He has not reported the matter to police - but slammed friends' 'betrayal'
+The 84-year-old does, however, confess to stealing books in return .",98.48979568542697,4.5899529457092285,0.05177297443151474,11,65,14.774453163146973,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_56,"Thefts took place over the past ten years but only came to light recently .
+Feared critic noticed gaps in collection at home in Wimbledon, London .
+He has not reported the matter to police - but slammed friends' 'betrayal'
+The 84-year-old does, however, confess to stealing books in return .","Thefts took place over the past ten years but only came to light recently .
+Feared critic noticed gaps in collection at home in Wimbledon, London .
+He has not reported the matter to police - but slammed friends' 'betrayal'
+The 84-year-old does, however, confess to stealing books in return .",46.50799189283245,3.8396241664886475,0.0772521160542965,179,65,14.974855422973633,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_57,"New YouGov opinion poll puts Labour on 36% and Tories on 32% .
+Also suggests Labour leader came out on top in the first TV contest .
+Miliband branded a 'North London geek' who could not stand up to Putin .
+David Cameron to visit the Queen on Monday to officially start campaign .","New YouGov opinion poll puts Labour on 36% and Tories on 32% .
+Also suggests Labour leader came out on top in the first TV contest .
+Miliband branded a 'North London geek' who could not stand up to Putin .
+David Cameron to visit the Queen on Monday to officially start campaign .",43.14572541453037,3.7645833492279053,0.05148114264011383,11,65,14.774453163146973,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_57,"New YouGov opinion poll puts Labour on 36% and Tories on 32% .
+Also suggests Labour leader came out on top in the first TV contest .
+Miliband branded a 'North London geek' who could not stand up to Putin .
+David Cameron to visit the Queen on Monday to officially start campaign .","New YouGov opinion poll puts Labour on 36% and Tories on 32% .
+Also suggests Labour leader came out on top in the first TV contest .
+Miliband branded a 'North London geek' who could not stand up to Putin .
+David Cameron to visit the Queen on Monday to officially start campaign .",42.841890937008,3.757516384124756,0.08141469582915306,191,65,14.988800048828125,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_58,"West Ham chairman was elevated to the House of Lords  last year .
+Said she would walk away from hit BBC show whenever Lord Sugar leaves .
+But the celebrity businesswoman said 'never say never' to London Mayor .","West Ham chairman was elevated to the House of Lords  last year .
+Said she would walk away from hit BBC show whenever Lord Sugar leaves .
+But the celebrity businesswoman said 'never say never' to London Mayor .",305.4266734131456,5.721709728240967,0.04479986056685448,11,44,14.749668598175049,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_58,"West Ham chairman was elevated to the House of Lords  last year .
+Said she would walk away from hit BBC show whenever Lord Sugar leaves .
+But the celebrity businesswoman said 'never say never' to London Mayor .","West Ham chairman was elevated to the House of Lords  last year .
+Said she would walk away from hit BBC show whenever Lord Sugar leaves .
+But the celebrity businesswoman said 'never say never' to London Mayor .",18.270443469133028,2.9052846431732178,0.07608173042535782,176,44,14.947086334228516,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_59,"Benjamin Netanyahu dismissed idea of Palestinian state during campaign .
+Alan Elsner: Israeli officials have started backing away from his statements .","Benjamin Netanyahu dismissed idea of Palestinian state during campaign .
+Alan Elsner: Israeli officials have started backing away from his statements .",208.20206673115123,5.3385090827941895,0.04277702793478966,11,26,14.727964878082275,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_59,"Benjamin Netanyahu dismissed idea of Palestinian state during campaign .
+Alan Elsner: Israeli officials have started backing away from his statements .","Benjamin Netanyahu dismissed idea of Palestinian state during campaign .
+Alan Elsner: Israeli officials have started backing away from his statements .",63.27507268067669,4.147491455078125,0.07466009631752968,170,26,14.91845703125,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_60,"Thousands travel abroad for cheaper surgeries to beat waiting lists .
+At least 65,000 per year are now going overseas for operations .
+Many travel to Poland for cataract treatment, and Spain for IVF .
+Thailand and Turkey are popular destinations for cosmetic surgery .","Thousands travel abroad for cheaper surgeries to beat waiting lists .
+At least 65,000 per year are now going overseas for operations .
+Many travel to Poland for cataract treatment, and Spain for IVF .
+Thailand and Turkey are popular destinations for cosmetic surgery .",29.218145959511443,3.3747899532318115,0.05060666799545288,11,56,14.763233184814453,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_60,"Thousands travel abroad for cheaper surgeries to beat waiting lists .
+At least 65,000 per year are now going overseas for operations .
+Many travel to Poland for cataract treatment, and Spain for IVF .
+Thailand and Turkey are popular destinations for cosmetic surgery .","Thousands travel abroad for cheaper surgeries to beat waiting lists .
+At least 65,000 per year are now going overseas for operations .
+Many travel to Poland for cataract treatment, and Spain for IVF .
+Thailand and Turkey are popular destinations for cosmetic surgery .",9.718591484841712,2.274040699005127,0.07684334367513657,172,56,14.955631256103516,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_61,"Jacob Saveisberg was forced to pose with police officers after his arrest .
+One photo shows an officer dangling the tiger prawns in front of his face .
+The 27-year-old stole two raw prawns from a restaurant in Patong .
+'He stole the prawns because he was very drunk,' a police officer said .
+Mr Saveisberg avoided a theft charge, which could have landed him in jail .
+He was fined 500 baht (AUS$20 or £10) for being drunk and disorderly .","Jacob Saveisberg was forced to pose with police officers after his arrest .
+One photo shows an officer dangling the tiger prawns in front of his face .
+The 27-year-old stole two raw prawns from a restaurant in Patong .
+'He stole the prawns because he was very drunk,' a police officer said .
+Mr Saveisberg avoided a theft charge, which could have landed him in jail .
+He was fined 500 baht (AUS$20 or £10) for being drunk and disorderly .",21.29879997742841,3.0586507320404053,0.05552726984024048,11,110,14.828039169311523,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_61,"Jacob Saveisberg was forced to pose with police officers after his arrest .
+One photo shows an officer dangling the tiger prawns in front of his face .
+The 27-year-old stole two raw prawns from a restaurant in Patong .
+'He stole the prawns because he was very drunk,' a police officer said .
+Mr Saveisberg avoided a theft charge, which could have landed him in jail .
+He was fined 500 baht (AUS$20 or £10) for being drunk and disorderly .","Jacob Saveisberg was forced to pose with police officers after his arrest .
+One photo shows an officer dangling the tiger prawns in front of his face .
+The 27-year-old stole two raw prawns from a restaurant in Patong .
+'He stole the prawns because he was very drunk,' a police officer said .
+Mr Saveisberg avoided a theft charge, which could have landed him in jail .
+He was fined 500 baht (AUS$20 or £10) for being drunk and disorderly .",7.000067221782376,1.9459197521209717,0.09853355586528778,185,110,15.036108493804932,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_62,"Kelly Gissendaner made recording 90 minutes before scheduled execution .
+Told her children to 'stay strong' and thanked her legal team .
+Recording was made feet from execution chamber in Jackson, Georgia .
+She had already eaten enormous cheeseburger and ice cream last meal .
+Officials called off lethal injection at the last minute over 'cloudy' drug .
+Gissendaner was convicted for orchestrating husband murder in 1997 .","Kelly Gissendaner made recording 90 minutes before scheduled execution .
+Told her children to 'stay strong' and thanked her legal team .
+Recording was made feet from execution chamber in Jackson, Georgia .
+She had already eaten enormous cheeseburger and ice cream last meal .
+Officials called off lethal injection at the last minute over 'cloudy' drug .
+Gissendaner was convicted for orchestrating husband murder in 1997 .",35.83590791541372,3.5789504051208496,0.05440878868103027,11,91,14.805802345275879,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_62,"Kelly Gissendaner made recording 90 minutes before scheduled execution .
+Told her children to 'stay strong' and thanked her legal team .
+Recording was made feet from execution chamber in Jackson, Georgia .
+She had already eaten enormous cheeseburger and ice cream last meal .
+Officials called off lethal injection at the last minute over 'cloudy' drug .
+Gissendaner was convicted for orchestrating husband murder in 1997 .","Kelly Gissendaner made recording 90 minutes before scheduled execution .
+Told her children to 'stay strong' and thanked her legal team .
+Recording was made feet from execution chamber in Jackson, Georgia .
+She had already eaten enormous cheeseburger and ice cream last meal .
+Officials called off lethal injection at the last minute over 'cloudy' drug .
+Gissendaner was convicted for orchestrating husband murder in 1997 .",16.5451534484525,2.806093215942383,0.09069447964429855,189,91,15.017510890960693,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_63,"600,000 women took on roles in mills, laboratories and factories to help First World War effort on Home Front .
+1,000 of these were working at Sebastian Ziani de Ferranti in Oldham, Greater Manchester, by end of war in 1918 .
+His firm had previously made meters and transformers, but switched production to fuses and 18-pounder shells .","600,000 women took on roles in mills, laboratories and factories to help First World War effort on Home Front .
+1,000 of these were working at Sebastian Ziani de Ferranti in Oldham, Greater Manchester, by end of war in 1918 .
+His firm had previously made meters and transformers, but switched production to fuses and 18-pounder shells .",32.40283676973448,3.478245973587036,0.05333639681339264,11,84,14.797510147094727,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_63,"600,000 women took on roles in mills, laboratories and factories to help First World War effort on Home Front .
+1,000 of these were working at Sebastian Ziani de Ferranti in Oldham, Greater Manchester, by end of war in 1918 .
+His firm had previously made meters and transformers, but switched production to fuses and 18-pounder shells .","600,000 women took on roles in mills, laboratories and factories to help First World War effort on Home Front .
+1,000 of these were working at Sebastian Ziani de Ferranti in Oldham, Greater Manchester, by end of war in 1918 .
+His firm had previously made meters and transformers, but switched production to fuses and 18-pounder shells .",8.68020231034707,2.1610448360443115,0.09710728004574776,192,84,15.013051509857178,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_64,"Roma held Juventus to a 1-1 draw in the top-of-the-table clash .
+Roma defender Vasilis Torosidis was sent off for a second bookable .
+Carlos Tevez gave visitors the lead with brilliant free kick after 64 minutes .
+Seydou Keita equalised for the home side with just over 10 minutes left .","Roma held Juventus to a 1-1 draw in the top-of-the-table clash .
+Roma defender Vasilis Torosidis was sent off for a second bookable .
+Carlos Tevez gave visitors the lead with brilliant free kick after 64 minutes .
+Seydou Keita equalised for the home side with just over 10 minutes left .",13.072186223256427,2.5704867839813232,0.05245756730437279,11,75,14.786688804626465,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_64,"Roma held Juventus to a 1-1 draw in the top-of-the-table clash .
+Roma defender Vasilis Torosidis was sent off for a second bookable .
+Carlos Tevez gave visitors the lead with brilliant free kick after 64 minutes .
+Seydou Keita equalised for the home side with just over 10 minutes left .","Roma held Juventus to a 1-1 draw in the top-of-the-table clash .
+Roma defender Vasilis Torosidis was sent off for a second bookable .
+Carlos Tevez gave visitors the lead with brilliant free kick after 64 minutes .
+Seydou Keita equalised for the home side with just over 10 minutes left .",8.546231349520678,2.1454904079437256,0.09794247895479202,198,75,15.009218692779541,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_65,"The NHS is launching phone apps to help people cope with depression .
+GPs can prescribe apps to patients who don't want to talk to a counsellor .
+But health chiefs stressed one-to-one counselling would still be available .","The NHS is launching phone apps to help people cope with depression .
+GPs can prescribe apps to patients who don't want to talk to a counsellor .
+But health chiefs stressed one-to-one counselling would still be available .",45.63359328970701,3.8206441402435303,0.04436696693301201,11,45,14.75020170211792,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_65,"The NHS is launching phone apps to help people cope with depression .
+GPs can prescribe apps to patients who don't want to talk to a counsellor .
+But health chiefs stressed one-to-one counselling would still be available .","The NHS is launching phone apps to help people cope with depression .
+GPs can prescribe apps to patients who don't want to talk to a counsellor .
+But health chiefs stressed one-to-one counselling would still be available .",17.295543148108848,2.8504488468170166,0.07600705325603485,178,45,14.949978828430176,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_66,"Originally it was thought the journey from one side of the Earth to the other - such as London to Antipodes Islands - would take 42 minutes .
+It examines the hypothetical scenario of falling through Earth .
+But student claims this doesn't take into account Earth's changing density .
+Alexander Klotz from McGill University  has published a new estimate .
+He claims the journey would actually take 38 minutes and 11 seconds .","Originally it was thought the journey from one side of the Earth to the other - such as London to Antipodes Islands - would take 42 minutes .
+It examines the hypothetical scenario of falling through Earth .
+But student claims this doesn't take into account Earth's changing density .
+Alexander Klotz from McGill University  has published a new estimate .
+He claims the journey would actually take 38 minutes and 11 seconds .",21.813370501153937,3.0825231075286865,0.05384378135204315,11,87,14.800217628479004,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_66,"Originally it was thought the journey from one side of the Earth to the other - such as London to Antipodes Islands - would take 42 minutes .
+It examines the hypothetical scenario of falling through Earth .
+But student claims this doesn't take into account Earth's changing density .
+Alexander Klotz from McGill University  has published a new estimate .
+He claims the journey would actually take 38 minutes and 11 seconds .","Originally it was thought the journey from one side of the Earth to the other - such as London to Antipodes Islands - would take 42 minutes .
+It examines the hypothetical scenario of falling through Earth .
+But student claims this doesn't take into account Earth's changing density .
+Alexander Klotz from McGill University  has published a new estimate .
+He claims the journey would actually take 38 minutes and 11 seconds .",10.569050276481136,2.3579299449920654,0.09769041836261749,175,87,14.996486186981201,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_67,"Women unknowingly filmed in shower, on train and in public by creep .
+Police believe footage is from up to 40 separate incidents across Sydney .
+Raided property last December and found GoPro and storage devices .
+One victim caught on camera believed to be aged under 16 .
+38-year-old due to face court Thursday, has been held since January .","Women unknowingly filmed in shower, on train and in public by creep .
+Police believe footage is from up to 40 separate incidents across Sydney .
+Raided property last December and found GoPro and storage devices .
+One victim caught on camera believed to be aged under 16 .
+38-year-old due to face court Thursday, has been held since January .",50.497490268361496,3.9219236373901367,0.05256343260407448,11,74,14.785385131835938,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_67,"Women unknowingly filmed in shower, on train and in public by creep .
+Police believe footage is from up to 40 separate incidents across Sydney .
+Raided property last December and found GoPro and storage devices .
+One victim caught on camera believed to be aged under 16 .
+38-year-old due to face court Thursday, has been held since January .","Women unknowingly filmed in shower, on train and in public by creep .
+Police believe footage is from up to 40 separate incidents across Sydney .
+Raided property last December and found GoPro and storage devices .
+One victim caught on camera believed to be aged under 16 .
+38-year-old due to face court Thursday, has been held since January .",31.923812458395965,3.4633522033691406,0.07821781933307648,176,74,14.982521057128906,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_68,"UK had hotter weather than Barcelona, Rome and Athens at the weekend - with the mercury hitting 17.5C .
+But  severe wind warning is in place for Scotland today, with gusts of 80mph forecast for exposed parts .
+Up to eight inches of rain forecast over 36 hours in Scotland, with four inches already falling in Highlands .","UK had hotter weather than Barcelona, Rome and Athens at the weekend - with the mercury hitting 17.5C .
+But  severe wind warning is in place for Scotland today, with gusts of 80mph forecast for exposed parts .
+Up to eight inches of rain forecast over 36 hours in Scotland, with four inches already falling in Highlands .",31.228187565587493,3.4413211345672607,0.05224566534161568,11,73,14.783514976501465,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_68,"UK had hotter weather than Barcelona, Rome and Athens at the weekend - with the mercury hitting 17.5C .
+But  severe wind warning is in place for Scotland today, with gusts of 80mph forecast for exposed parts .
+Up to eight inches of rain forecast over 36 hours in Scotland, with four inches already falling in Highlands .","UK had hotter weather than Barcelona, Rome and Athens at the weekend - with the mercury hitting 17.5C .
+But  severe wind warning is in place for Scotland today, with gusts of 80mph forecast for exposed parts .
+Up to eight inches of rain forecast over 36 hours in Scotland, with four inches already falling in Highlands .",34.36626860698462,3.5370755195617676,0.07767372950911522,178,73,14.984105110168457,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_69,"RedDot Hotel in Taiwan has installed a 30 metre long stainless steel slide so guests don't have to wait for the lift .
+The slippery attraction was inspired by the creative Google offices and designed by General Manager, Stephen Wu .
+Wu said that the slide brings people back to their childhoods and has guests laughing on their way down .","RedDot Hotel in Taiwan has installed a 30 metre long stainless steel slide so guests don't have to wait for the lift .
+The slippery attraction was inspired by the creative Google offices and designed by General Manager, Stephen Wu .
+Wu said that the slide brings people back to their childhoods and has guests laughing on their way down .",48.288120745704276,3.877185583114624,0.05181222781538963,11,68,14.77845573425293,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_69,"RedDot Hotel in Taiwan has installed a 30 metre long stainless steel slide so guests don't have to wait for the lift .
+The slippery attraction was inspired by the creative Google offices and designed by General Manager, Stephen Wu .
+Wu said that the slide brings people back to their childhoods and has guests laughing on their way down .","RedDot Hotel in Taiwan has installed a 30 metre long stainless steel slide so guests don't have to wait for the lift .
+The slippery attraction was inspired by the creative Google offices and designed by General Manager, Stephen Wu .
+Wu said that the slide brings people back to their childhoods and has guests laughing on their way down .",16.553632720570256,2.806605577468872,0.0782991386950016,182,68,14.982521057128906,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_70,"Liverpool's Emre Can positive about the future of the club .
+The 21-year-old believes the club are at the start of a new era .
+Can happy with the start he has made to Anfield career .
+CLICK HERE for all the latest Liverpool news .","Liverpool's Emre Can positive about the future of the club .
+The 21-year-old believes the club are at the start of a new era .
+Can happy with the start he has made to Anfield career .
+CLICK HERE for all the latest Liverpool news .",39.81658344377389,3.684283494949341,0.04506620019674301,11,53,14.760507106781006,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_70,"Liverpool's Emre Can positive about the future of the club .
+The 21-year-old believes the club are at the start of a new era .
+Can happy with the start he has made to Anfield career .
+CLICK HERE for all the latest Liverpool news .","Liverpool's Emre Can positive about the future of the club .
+The 21-year-old believes the club are at the start of a new era .
+Can happy with the start he has made to Anfield career .
+CLICK HERE for all the latest Liverpool news .",21.444190462405153,3.0654537677764893,0.07693018019199371,181,53,14.963552474975586,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_71,"Aidan Turner has been dating fellow actor Sarah Greene for four years .
+The Irish couple say they've 'never questioned' having to work apart .
+Greene won plaudits in The Cripple of Innishmaan with Daniel Radcliffe .
+She's set to star in a new comedy with Sienna Miller and Bradley Cooper .","Aidan Turner has been dating fellow actor Sarah Greene for four years .
+The Irish couple say they've 'never questioned' having to work apart .
+Greene won plaudits in The Cripple of Innishmaan with Daniel Radcliffe .
+She's set to star in a new comedy with Sienna Miller and Bradley Cooper .",59.22039107167323,4.081265926361084,0.051636043936014175,11,66,14.775163650512695,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_71,"Aidan Turner has been dating fellow actor Sarah Greene for four years .
+The Irish couple say they've 'never questioned' having to work apart .
+Greene won plaudits in The Cripple of Innishmaan with Daniel Radcliffe .
+She's set to star in a new comedy with Sienna Miller and Bradley Cooper .","Aidan Turner has been dating fellow actor Sarah Greene for four years .
+The Irish couple say they've 'never questioned' having to work apart .
+Greene won plaudits in The Cripple of Innishmaan with Daniel Radcliffe .
+She's set to star in a new comedy with Sienna Miller and Bradley Cooper .",19.51506317495482,2.971186637878418,0.07794451713562012,189,66,14.988251686096191,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_72,"Christian Connor was a mental health support worker at two hospitals .
+He secretly filmed female patients in the toilets and women in a house .
+Also groomed 13-year-old boy, getting him to send images of his feet .
+Connor was driven by his 'addictive personality' and a 'foot fetish'
+Student claimed he 'got a buzz' from spying on people in the bathroom .
+Judge jailed 'odious' and 'merciless' mental health worker for 16 months .
+He was also found with under age and extreme pornography on computer .","Christian Connor was a mental health support worker at two hospitals .
+He secretly filmed female patients in the toilets and women in a house .
+Also groomed 13-year-old boy, getting him to send images of his feet .
+Connor was driven by his 'addictive personality' and a 'foot fetish'
+Student claimed he 'got a buzz' from spying on people in the bathroom .
+Judge jailed 'odious' and 'merciless' mental health worker for 16 months .
+He was also found with under age and extreme pornography on computer .",35.1434154989684,3.5594372749328613,0.05572016164660454,11,111,14.828850746154785,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_72,"Christian Connor was a mental health support worker at two hospitals .
+He secretly filmed female patients in the toilets and women in a house .
+Also groomed 13-year-old boy, getting him to send images of his feet .
+Connor was driven by his 'addictive personality' and a 'foot fetish'
+Student claimed he 'got a buzz' from spying on people in the bathroom .
+Judge jailed 'odious' and 'merciless' mental health worker for 16 months .
+He was also found with under age and extreme pornography on computer .","Christian Connor was a mental health support worker at two hospitals .
+He secretly filmed female patients in the toilets and women in a house .
+Also groomed 13-year-old boy, getting him to send images of his feet .
+Connor was driven by his 'addictive personality' and a 'foot fetish'
+Student claimed he 'got a buzz' from spying on people in the bathroom .
+Judge jailed 'odious' and 'merciless' mental health worker for 16 months .
+He was also found with under age and extreme pornography on computer .",9.798720685599594,2.2822518348693848,0.09840098395943642,183,111,15.034095287322998,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_73,"Brazil face Chile at the Emirates Stadium in a friendly on Sunday .
+Neymar, Thiago Silva and Oscar have been training at Arsenal's stadium .
+Brazil head coach Dunga says Neymar and Willian are key to his side .
+He praises the attacking pair's ability to create opportunities in movement .","Brazil face Chile at the Emirates Stadium in a friendly on Sunday .
+Neymar, Thiago Silva and Oscar have been training at Arsenal's stadium .
+Brazil head coach Dunga says Neymar and Willian are key to his side .
+He praises the attacking pair's ability to create opportunities in movement .",31.61537523746774,3.453643560409546,0.05105772241950035,11,60,14.768800735473633,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_73,"Brazil face Chile at the Emirates Stadium in a friendly on Sunday .
+Neymar, Thiago Silva and Oscar have been training at Arsenal's stadium .
+Brazil head coach Dunga says Neymar and Willian are key to his side .
+He praises the attacking pair's ability to create opportunities in movement .","Brazil face Chile at the Emirates Stadium in a friendly on Sunday .
+Neymar, Thiago Silva and Oscar have been training at Arsenal's stadium .
+Brazil head coach Dunga says Neymar and Willian are key to his side .
+He praises the attacking pair's ability to create opportunities in movement .",20.45512166412468,3.018233299255371,0.07708331942558289,184,60,14.974855422973633,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_74,"Look for gay rights protests at Lucas Oil Stadium as the men's college basketball tournament comes to Indianapolis, where the NCAA is based .
+Law signed Thursday trumps state and local statutes that force business owners to serve the public in ways that violate their religious beliefs .
+Gay rights groups see the measure – the 20th of its kind in America – as a back-door license to discriminate .
+Republican Gov. Mike Pence signed it while insisting that it brings Indiana in line with a 1993 federal religious-protection law signed by Bill Clinton .
+Pence is a long-shot but still in the hunt as a potential 2016 Republican presidential nominee .","Look for gay rights protests at Lucas Oil Stadium as the men's college basketball tournament comes to Indianapolis, where the NCAA is based .
+Law signed Thursday trumps state and local statutes that force business owners to serve the public in ways that violate their religious beliefs .
+Gay rights groups see the measure – the 20th of its kind in America – as a back-door license to discriminate .
+Republican Gov. Mike Pence signed it while insisting that it brings Indiana in line with a 1993 federal religious-protection law signed by Bill Clinton .
+Pence is a long-shot but still in the hunt as a potential 2016 Republican presidential nominee .",24.509736668518194,3.199070453643799,0.06934542581439018,11,132,14.853906154632568,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_74,"Look for gay rights protests at Lucas Oil Stadium as the men's college basketball tournament comes to Indianapolis, where the NCAA is based .
+Law signed Thursday trumps state and local statutes that force business owners to serve the public in ways that violate their religious beliefs .
+Gay rights groups see the measure – the 20th of its kind in America – as a back-door license to discriminate .
+Republican Gov. Mike Pence signed it while insisting that it brings Indiana in line with a 1993 federal religious-protection law signed by Bill Clinton .
+Pence is a long-shot but still in the hunt as a potential 2016 Republican presidential nominee .","Look for gay rights protests at Lucas Oil Stadium as the men's college basketball tournament comes to Indianapolis, where the NCAA is based .
+Law signed Thursday trumps state and local statutes that force business owners to serve the public in ways that violate their religious beliefs .
+Gay rights groups see the measure – the 20th of its kind in America – as a back-door license to discriminate .
+Republican Gov. Mike Pence signed it while insisting that it brings Indiana in line with a 1993 federal religious-protection law signed by Bill Clinton .
+Pence is a long-shot but still in the hunt as a potential 2016 Republican presidential nominee .",16.940676713739474,2.8297176361083984,0.09840848296880722,162,132,15.034095287322998,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_75,"Paul the cow, a rescued resident of the animal sanctuary in Germany was filmed as he enjoyed a grooming session on a giant cleaning machine .","Paul the cow, a rescued resident of the animal sanctuary in Germany was filmed as he enjoyed a grooming session on a giant cleaning machine .",141.75059463758996,4.954069137573242,0.04291686415672302,11,27,14.7291579246521,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_75,"Paul the cow, a rescued resident of the animal sanctuary in Germany was filmed as he enjoyed a grooming session on a giant cleaning machine .","Paul the cow, a rescued resident of the animal sanctuary in Germany was filmed as he enjoyed a grooming session on a giant cleaning machine .",6.629098900787245,1.89146888256073,0.07554544508457184,193,27,14.947086334228516,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_76,"England, Ireland and Wales can all win the Six Nations title on Saturday .
+But Wales will not have a trophy at their game against Italy in Rome .
+There will be trophies at England vs France and Scotland vs Ireland .
+Wales will arrange a trophy presentation in Cardiff on Sunday or Monday .","England, Ireland and Wales can all win the Six Nations title on Saturday .
+But Wales will not have a trophy at their game against Italy in Rome .
+There will be trophies at England vs France and Scotland vs Ireland .
+Wales will arrange a trophy presentation in Cardiff on Sunday or Monday .",32.24366778639204,3.4733216762542725,0.050969138741493225,11,57,14.764967918395996,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_76,"England, Ireland and Wales can all win the Six Nations title on Saturday .
+But Wales will not have a trophy at their game against Italy in Rome .
+There will be trophies at England vs France and Scotland vs Ireland .
+Wales will arrange a trophy presentation in Cardiff on Sunday or Monday .","England, Ireland and Wales can all win the Six Nations title on Saturday .
+But Wales will not have a trophy at their game against Italy in Rome .
+There will be trophies at England vs France and Scotland vs Ireland .
+Wales will arrange a trophy presentation in Cardiff on Sunday or Monday .",19.882501646688855,2.989840030670166,0.07678820937871933,176,57,14.962103843688965,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_77,"Scott Brown was photographed slumped in a street in Edinburgh last week .
+Celtic captain played in the League Cup final win on Sunday .
+Brown says he has put the incident behind him now .
+Celtic are pushing for a domestic treble after clinching first silverware .","Scott Brown was photographed slumped in a street in Edinburgh last week .
+Celtic captain played in the League Cup final win on Sunday .
+Brown says he has put the incident behind him now .
+Celtic are pushing for a domestic treble after clinching first silverware .",46.08567995262696,3.8305022716522217,0.05055202543735504,11,56,14.763233184814453,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_77,"Scott Brown was photographed slumped in a street in Edinburgh last week .
+Celtic captain played in the League Cup final win on Sunday .
+Brown says he has put the incident behind him now .
+Celtic are pushing for a domestic treble after clinching first silverware .","Scott Brown was photographed slumped in a street in Edinburgh last week .
+Celtic captain played in the League Cup final win on Sunday .
+Brown says he has put the incident behind him now .
+Celtic are pushing for a domestic treble after clinching first silverware .",15.715279044566302,2.7546334266662598,0.08125707134604454,184,56,14.970396041870117,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_78,"Group of Chelsea fans stopped Souleymane Sylla, 33, getting onto the train .
+They were filmed chanting song: 'We're racist and that's the way we like it'
+Police want football ban order imposed on the five men allegedly involved .
+Supporters appeared in court today, saying they will fight proposed ban .
+Men are Richard Barklie, 50; Joshua Parsons, 20; Dean Callis, 32; Jordan Munday, 20 and William Simpson, 26 .
+Orders can last five years and stop fans going to matches home and away .","Group of Chelsea fans stopped Souleymane Sylla, 33, getting onto the train .
+They were filmed chanting song: 'We're racist and that's the way we like it'
+Police want football ban order imposed on the five men allegedly involved .
+Supporters appeared in court today, saying they will fight proposed ban .
+Men are Richard Barklie, 50; Joshua Parsons, 20; Dean Callis, 32; Jordan Munday, 20 and William Simpson, 26 .
+Orders can last five years and stop fans going to matches home and away .",39.663424214795114,3.680429458618164,0.06825480237603188,11,123,14.844261646270752,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_78,"Group of Chelsea fans stopped Souleymane Sylla, 33, getting onto the train .
+They were filmed chanting song: 'We're racist and that's the way we like it'
+Police want football ban order imposed on the five men allegedly involved .
+Supporters appeared in court today, saying they will fight proposed ban .
+Men are Richard Barklie, 50; Joshua Parsons, 20; Dean Callis, 32; Jordan Munday, 20 and William Simpson, 26 .
+Orders can last five years and stop fans going to matches home and away .","Group of Chelsea fans stopped Souleymane Sylla, 33, getting onto the train .
+They were filmed chanting song: 'We're racist and that's the way we like it'
+Police want football ban order imposed on the five men allegedly involved .
+Supporters appeared in court today, saying they will fight proposed ban .
+Men are Richard Barklie, 50; Joshua Parsons, 20; Dean Callis, 32; Jordan Munday, 20 and William Simpson, 26 .
+Orders can last five years and stop fans going to matches home and away .",20.494388937349857,3.020151138305664,0.10005735978484154,194,123,15.062290668487549,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_79,"Police confirmed baby Christopher Swist, who was on life support, died .
+The five-month-old boy joins his older siblings, who died Friday after a botched murder-suicide hatched by their mother Jessica McCarty, 33 .
+McCarty is the only survivor of the incident, and waived her right to appear in court on Sunday; she is being held without bond .
+She has been charged with two counts of murder and one count of attempted murder, but the attempted murder charge could be upgraded .
+In her booking photo, McCarty wears a suicide-prevention vest with bandages on her slashed wrists .
+It has been revealed that McCarty was investigated by the Department of Children and Families in 2009 .
+She was told to seek mental health counseling after the investigation .","Police confirmed baby Christopher Swist, who was on life support, died .
+The five-month-old boy joins his older siblings, who died Friday after a botched murder-suicide hatched by their mother Jessica McCarty, 33 .
+McCarty is the only survivor of the incident, and waived her right to appear in court on Sunday; she is being held without bond .
+She has been charged with two counts of murder and one count of attempted murder, but the attempted murder charge could be upgraded .
+In her booking photo, McCarty wears a suicide-prevention vest with bandages on her slashed wrists .
+It has been revealed that McCarty was investigated by the Department of Children and Families in 2009 .
+She was told to seek mental health counseling after the investigation .",15.337790316331544,2.7303197383880615,0.07498007640242577,11,157,14.884609699249268,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_79,"Police confirmed baby Christopher Swist, who was on life support, died .
+The five-month-old boy joins his older siblings, who died Friday after a botched murder-suicide hatched by their mother Jessica McCarty, 33 .
+McCarty is the only survivor of the incident, and waived her right to appear in court on Sunday; she is being held without bond .
+She has been charged with two counts of murder and one count of attempted murder, but the attempted murder charge could be upgraded .
+In her booking photo, McCarty wears a suicide-prevention vest with bandages on her slashed wrists .
+It has been revealed that McCarty was investigated by the Department of Children and Families in 2009 .
+She was told to seek mental health counseling after the investigation .","Police confirmed baby Christopher Swist, who was on life support, died .
+The five-month-old boy joins his older siblings, who died Friday after a botched murder-suicide hatched by their mother Jessica McCarty, 33 .
+McCarty is the only survivor of the incident, and waived her right to appear in court on Sunday; she is being held without bond .
+She has been charged with two counts of murder and one count of attempted murder, but the attempted murder charge could be upgraded .
+In her booking photo, McCarty wears a suicide-prevention vest with bandages on her slashed wrists .
+It has been revealed that McCarty was investigated by the Department of Children and Families in 2009 .
+She was told to seek mental health counseling after the investigation .",10.378389720497534,2.3397257328033447,0.10156847164034843,176,157,15.081403732299805,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_80,"The Belgian duo took to the dance floor on Monday night with some friends .
+Manchester United face Newcastle in the Premier League on Wednesday .
+Red Devils will be looking for just their second league away win in seven .
+Louis van Gaal's side currently sit two points clear of Liverpool in fourth .","The Belgian duo took to the dance floor on Monday night with some friends .
+Manchester United face Newcastle in the Premier League on Wednesday .
+Red Devils will be looking for just their second league away win in seven .
+Louis van Gaal's side currently sit two points clear of Liverpool in fourth .",32.16869443911578,3.470993757247925,0.05075964704155922,11,57,14.764967918395996,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_80,"The Belgian duo took to the dance floor on Monday night with some friends .
+Manchester United face Newcastle in the Premier League on Wednesday .
+Red Devils will be looking for just their second league away win in seven .
+Louis van Gaal's side currently sit two points clear of Liverpool in fourth .","The Belgian duo took to the dance floor on Monday night with some friends .
+Manchester United face Newcastle in the Premier League on Wednesday .
+Red Devils will be looking for just their second league away win in seven .
+Louis van Gaal's side currently sit two points clear of Liverpool in fourth .",26.76681888634084,3.287163019180298,0.08115910738706589,183,57,14.970396041870117,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_81,"Mob pulls rape suspect out of jail and kills him .
+Suspect was undocumented Bangladeshi settler .
+Racial tensions between local Naga people and Bangladeshi migrants high .","Mob pulls rape suspect out of jail and kills him .
+Suspect was undocumented Bangladeshi settler .
+Racial tensions between local Naga people and Bangladeshi migrants high .",116.56400188242833,4.7584404945373535,0.04599418118596077,11,38,14.741909503936768,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_81,"Mob pulls rape suspect out of jail and kills him .
+Suspect was undocumented Bangladeshi settler .
+Racial tensions between local Naga people and Bangladeshi migrants high .","Mob pulls rape suspect out of jail and kills him .
+Suspect was undocumented Bangladeshi settler .
+Racial tensions between local Naga people and Bangladeshi migrants high .",18.47110816238424,2.916207790374756,0.07633641362190247,190,38,14.955631256103516,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_82,"GIF creator: It's pronounced ""JIF""
+Steve Wilhite created the Graphics Interchange Format in 1987 at Compuserve .
+He pronounced the issue closed at the Webby Awards in 2013 .
+And yet, some partisans remain unswayed .","GIF creator: It's pronounced ""JIF""
+Steve Wilhite created the Graphics Interchange Format in 1987 at Compuserve .
+He pronounced the issue closed at the Webby Awards in 2013 .
+And yet, some partisans remain unswayed .",30.158418352881146,3.406464099884033,0.05102473497390747,11,60,14.768800735473633,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_82,"GIF creator: It's pronounced ""JIF""
+Steve Wilhite created the Graphics Interchange Format in 1987 at Compuserve .
+He pronounced the issue closed at the Webby Awards in 2013 .
+And yet, some partisans remain unswayed .","GIF creator: It's pronounced ""JIF""
+Steve Wilhite created the Graphics Interchange Format in 1987 at Compuserve .
+He pronounced the issue closed at the Webby Awards in 2013 .
+And yet, some partisans remain unswayed .",13.278407266684379,2.58613920211792,0.09818504750728607,210,60,15.005425930023193,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_83,"Jaguar Land Rover has breathed new life into its iconic Defender model .
+It has confirmed it will create a new version of the 4x4, liked by the Queen .
+But it's understood despite £600m of UK investment, it will be built abroad .","Jaguar Land Rover has breathed new life into its iconic Defender model .
+It has confirmed it will create a new version of the 4x4, liked by the Queen .
+But it's understood despite £600m of UK investment, it will be built abroad .",23.83588383088241,3.171192169189453,0.050719015300273895,11,56,14.763233184814453,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_83,"Jaguar Land Rover has breathed new life into its iconic Defender model .
+It has confirmed it will create a new version of the 4x4, liked by the Queen .
+But it's understood despite £600m of UK investment, it will be built abroad .","Jaguar Land Rover has breathed new life into its iconic Defender model .
+It has confirmed it will create a new version of the 4x4, liked by the Queen .
+But it's understood despite £600m of UK investment, it will be built abroad .",12.380327876763705,2.516108751296997,0.07735027000308037,193,56,14.980507850646973,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_84,"Francis revealed he hasn't enjoyed a slice pizza since being elected  Pope .
+Pizza-maker delivered him a pie while he was on the Popemobile in Naples .
+Worker at Don Ernesto pizzeria wrote Il Papa - the Pope - on it with dough .
+His father famously gave former US president Bill Clinton a pizza in 1994 .
+Pope Francis happily accepted the pizza as thousands of people cheered .
+Pontiff also dined with gay, HIV-positive prisoners in Naples on Saturday .","Francis revealed he hasn't enjoyed a slice pizza since being elected  Pope .
+Pizza-maker delivered him a pie while he was on the Popemobile in Naples .
+Worker at Don Ernesto pizzeria wrote Il Papa - the Pope - on it with dough .
+His father famously gave former US president Bill Clinton a pizza in 1994 .
+Pope Francis happily accepted the pizza as thousands of people cheered .
+Pontiff also dined with gay, HIV-positive prisoners in Naples on Saturday .",52.02714165228256,3.951765537261963,0.05505700409412384,11,102,14.818553924560547,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_84,"Francis revealed he hasn't enjoyed a slice pizza since being elected  Pope .
+Pizza-maker delivered him a pie while he was on the Popemobile in Naples .
+Worker at Don Ernesto pizzeria wrote Il Papa - the Pope - on it with dough .
+His father famously gave former US president Bill Clinton a pizza in 1994 .
+Pope Francis happily accepted the pizza as thousands of people cheered .
+Pontiff also dined with gay, HIV-positive prisoners in Naples on Saturday .","Francis revealed he hasn't enjoyed a slice pizza since being elected  Pope .
+Pizza-maker delivered him a pie while he was on the Popemobile in Naples .
+Worker at Don Ernesto pizzeria wrote Il Papa - the Pope - on it with dough .
+His father famously gave former US president Bill Clinton a pizza in 1994 .
+Pope Francis happily accepted the pizza as thousands of people cheered .
+Pontiff also dined with gay, HIV-positive prisoners in Naples on Saturday .",31.208076627036768,3.4406769275665283,0.09789808839559555,184,102,15.025271892547607,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_85,"West Ham United lost 1-0 to Chelsea at Upton Park on Wednesday .
+Hammers have 10 days until their next game with no FA Cup match .
+The team are heading out to Dubai for a warm weather break .
+Cheikhou Kouyate posted an Instagram snap with his team-mates .
+CLICK HERE for all the latest West Ham news .","West Ham United lost 1-0 to Chelsea at Upton Park on Wednesday .
+Hammers have 10 days until their next game with no FA Cup match .
+The team are heading out to Dubai for a warm weather break .
+Cheikhou Kouyate posted an Instagram snap with his team-mates .
+CLICK HERE for all the latest West Ham news .",19.072616811973347,2.948253631591797,0.05225849524140358,11,73,14.783514976501465,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_85,"West Ham United lost 1-0 to Chelsea at Upton Park on Wednesday .
+Hammers have 10 days until their next game with no FA Cup match .
+The team are heading out to Dubai for a warm weather break .
+Cheikhou Kouyate posted an Instagram snap with his team-mates .
+CLICK HERE for all the latest West Ham news .","West Ham United lost 1-0 to Chelsea at Upton Park on Wednesday .
+Hammers have 10 days until their next game with no FA Cup match .
+The team are heading out to Dubai for a warm weather break .
+Cheikhou Kouyate posted an Instagram snap with his team-mates .
+CLICK HERE for all the latest West Ham news .",12.274691128629952,2.5075395107269287,0.09726850315928459,202,73,15.011858463287354,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_86,"Chile midfielder Charles Aranguiz is reportedly a target for Arsenal .
+He has been linked with a £5million switch from Brazilian side Internacional .
+Aranguiz played at The Emirates as Chile lost 1-0 to Brazil on Sunday .","Chile midfielder Charles Aranguiz is reportedly a target for Arsenal .
+He has been linked with a £5million switch from Brazilian side Internacional .
+Aranguiz played at The Emirates as Chile lost 1-0 to Brazil on Sunday .",29.12009511645876,3.3714284896850586,0.044402625411748886,11,48,14.754034519195557,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_86,"Chile midfielder Charles Aranguiz is reportedly a target for Arsenal .
+He has been linked with a £5million switch from Brazilian side Internacional .
+Aranguiz played at The Emirates as Chile lost 1-0 to Brazil on Sunday .","Chile midfielder Charles Aranguiz is reportedly a target for Arsenal .
+He has been linked with a £5million switch from Brazilian side Internacional .
+Aranguiz played at The Emirates as Chile lost 1-0 to Brazil on Sunday .",7.053517981896912,1.953526496887207,0.07675603777170181,185,48,14.962103843688965,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_87,"An ice-cream parlour in Victoria has created a Vegemite flavour .
+The flavour was conjured up on Australia Day 2011 .
+Dooley's on the Great Ocean Road sells the unique product .
+Owner Dooley Milner says Vegemite flavour is big hit with foreign tourists .
+But it has some critics online .","An ice-cream parlour in Victoria has created a Vegemite flavour .
+The flavour was conjured up on Australia Day 2011 .
+Dooley's on the Great Ocean Road sells the unique product .
+Owner Dooley Milner says Vegemite flavour is big hit with foreign tourists .
+But it has some critics online .",50.312949117072655,3.918262481689453,0.052115123718976974,11,70,14.779935836791992,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_87,"An ice-cream parlour in Victoria has created a Vegemite flavour .
+The flavour was conjured up on Australia Day 2011 .
+Dooley's on the Great Ocean Road sells the unique product .
+Owner Dooley Milner says Vegemite flavour is big hit with foreign tourists .
+But it has some critics online .","An ice-cream parlour in Victoria has created a Vegemite flavour .
+The flavour was conjured up on Australia Day 2011 .
+Dooley's on the Great Ocean Road sells the unique product .
+Owner Dooley Milner says Vegemite flavour is big hit with foreign tourists .
+But it has some critics online .",16.85940219505158,2.824908494949341,0.09795108437538147,196,70,15.000926494598389,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_88,"Ireland crowned 2015 Six Nations champions after dramatic final day .
+Ireland beat Scotland 40-10 at Murrayfield to move into driving seat .
+England's 55-35 win over France not enough for Stuart Lancaster's men .
+Ireland fans in Edinburgh watched the drama unfold at Twickenham .","Ireland crowned 2015 Six Nations champions after dramatic final day .
+Ireland beat Scotland 40-10 at Murrayfield to move into driving seat .
+England's 55-35 win over France not enough for Stuart Lancaster's men .
+Ireland fans in Edinburgh watched the drama unfold at Twickenham .",19.665552173682595,2.9788684844970703,0.05167405679821968,11,68,14.77845573425293,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_88,"Ireland crowned 2015 Six Nations champions after dramatic final day .
+Ireland beat Scotland 40-10 at Murrayfield to move into driving seat .
+England's 55-35 win over France not enough for Stuart Lancaster's men .
+Ireland fans in Edinburgh watched the drama unfold at Twickenham .","Ireland crowned 2015 Six Nations champions after dramatic final day .
+Ireland beat Scotland 40-10 at Murrayfield to move into driving seat .
+England's 55-35 win over France not enough for Stuart Lancaster's men .
+Ireland fans in Edinburgh watched the drama unfold at Twickenham .",10.382158917392669,2.3400888442993164,0.09816084802150726,199,68,15.00184679031372,8,0.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_89,"Jurgen Klopp had lauded ex-Manchester United midfielder Shinji Kagawa .
+The Dortmund boss has praised Kagawa's style of play and movement .
+Kagawa has scored just one league goal since sealing Dortmund return .
+Klopp has stated his delight at Marco Reus' decision to stay at club .","Jurgen Klopp had lauded ex-Manchester United midfielder Shinji Kagawa .
+The Dortmund boss has praised Kagawa's style of play and movement .
+Kagawa has scored just one league goal since sealing Dortmund return .
+Klopp has stated his delight at Marco Reus' decision to stay at club .",40.02328739760953,3.6894614696502686,0.05116129666566849,11,62,14.770620346069336,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_89,"Jurgen Klopp had lauded ex-Manchester United midfielder Shinji Kagawa .
+The Dortmund boss has praised Kagawa's style of play and movement .
+Kagawa has scored just one league goal since sealing Dortmund return .
+Klopp has stated his delight at Marco Reus' decision to stay at club .","Jurgen Klopp had lauded ex-Manchester United midfielder Shinji Kagawa .
+The Dortmund boss has praised Kagawa's style of play and movement .
+Kagawa has scored just one league goal since sealing Dortmund return .
+Klopp has stated his delight at Marco Reus' decision to stay at club .",20.252251491500786,3.008265972137451,0.07802768424153328,179,62,14.971785545349121,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_90,"Arsenal face Monaco on Tuesday night in the UEFA Champions League .
+Emmanuel Petit played under Arsene Wenger at Monaco and Arsenal .
+Former Gunners midfielder praises his former manager's work ethic .
+Petit also reveals Wengers' habits that are 'like in the Matrix'
+He says Thierry Henry should not be mentioned as Wenger's successor .
+Nigel Winterburn: Arsenal MUST seriously challenge for Premier League title in next two seasons .
+CLICK HERE for all the latest Arsenal news .","Arsenal face Monaco on Tuesday night in the UEFA Champions League .
+Emmanuel Petit played under Arsene Wenger at Monaco and Arsenal .
+Former Gunners midfielder praises his former manager's work ethic .
+Petit also reveals Wengers' habits that are 'like in the Matrix'
+He says Thierry Henry should not be mentioned as Wenger's successor .
+Nigel Winterburn: Arsenal MUST seriously challenge for Premier League title in next two seasons .
+CLICK HERE for all the latest Arsenal news .",35.37453167222633,3.5659921169281006,0.054382748901844025,11,95,14.810261726379395,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_90,"Arsenal face Monaco on Tuesday night in the UEFA Champions League .
+Emmanuel Petit played under Arsene Wenger at Monaco and Arsenal .
+Former Gunners midfielder praises his former manager's work ethic .
+Petit also reveals Wengers' habits that are 'like in the Matrix'
+He says Thierry Henry should not be mentioned as Wenger's successor .
+Nigel Winterburn: Arsenal MUST seriously challenge for Premier League title in next two seasons .
+CLICK HERE for all the latest Arsenal news .","Arsenal face Monaco on Tuesday night in the UEFA Champions League .
+Emmanuel Petit played under Arsene Wenger at Monaco and Arsenal .
+Former Gunners midfielder praises his former manager's work ethic .
+Petit also reveals Wengers' habits that are 'like in the Matrix'
+He says Thierry Henry should not be mentioned as Wenger's successor .
+Nigel Winterburn: Arsenal MUST seriously challenge for Premier League title in next two seasons .
+CLICK HERE for all the latest Arsenal news .",22.052547650375185,3.093428134918213,0.09021337702870369,185,95,15.017510890960693,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_91,"Defending champion Flavia Pennetta beat Maria Sharapova in three sets .
+Sharapova won the first set before the Italian rallied to win 3-6 6-3 6-2 .
+World No 1 Serena Williams beat Sloane Stephens 6-7 (3/7) 6-2 6-2 .","Defending champion Flavia Pennetta beat Maria Sharapova in three sets .
+Sharapova won the first set before the Italian rallied to win 3-6 6-3 6-2 .
+World No 1 Serena Williams beat Sloane Stephens 6-7 (3/7) 6-2 6-2 .",8.328201303405292,2.11964750289917,0.05197231099009514,11,70,14.779935836791992,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_91,"Defending champion Flavia Pennetta beat Maria Sharapova in three sets .
+Sharapova won the first set before the Italian rallied to win 3-6 6-3 6-2 .
+World No 1 Serena Williams beat Sloane Stephens 6-7 (3/7) 6-2 6-2 .","Defending champion Flavia Pennetta beat Maria Sharapova in three sets .
+Sharapova won the first set before the Italian rallied to win 3-6 6-3 6-2 .
+World No 1 Serena Williams beat Sloane Stephens 6-7 (3/7) 6-2 6-2 .",5.7292723952434015,1.7455885410308838,0.0912749320268631,194,70,14.999106884002686,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_92,"A cat is recovering after undergoing urgent surgery on Tuesday night .
+Veterinarian Dr Jess Beer says the metal arrow was 'quite deeply imbedded' in the cat's right eye .
+Dr Beers believes this was a deliberate attack and the incident is being investigated by animal welfare .","A cat is recovering after undergoing urgent surgery on Tuesday night .
+Veterinarian Dr Jess Beer says the metal arrow was 'quite deeply imbedded' in the cat's right eye .
+Dr Beers believes this was a deliberate attack and the incident is being investigated by animal welfare .",72.39873974220168,4.282188892364502,0.05064987763762474,11,57,14.764967918395996,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_92,"A cat is recovering after undergoing urgent surgery on Tuesday night .
+Veterinarian Dr Jess Beer says the metal arrow was 'quite deeply imbedded' in the cat's right eye .
+Dr Beers believes this was a deliberate attack and the incident is being investigated by animal welfare .","A cat is recovering after undergoing urgent surgery on Tuesday night .
+Veterinarian Dr Jess Beer says the metal arrow was 'quite deeply imbedded' in the cat's right eye .
+Dr Beers believes this was a deliberate attack and the incident is being investigated by animal welfare .",7.318654798398714,1.9904265403747559,0.07658234983682632,174,57,14.959465980529785,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_93,"Images show appalling conditions at a landfill at Matuail in Dhaka .
+It's the product of over three and a half million people's rubbish .
+The waste is nearly all organic, so the smell is horrific, said photographer .","Images show appalling conditions at a landfill at Matuail in Dhaka .
+It's the product of over three and a half million people's rubbish .
+The waste is nearly all organic, so the smell is horrific, said photographer .",73.7247633737881,4.3003387451171875,0.04419592767953873,11,46,14.752214908599854,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_93,"Images show appalling conditions at a landfill at Matuail in Dhaka .
+It's the product of over three and a half million people's rubbish .
+The waste is nearly all organic, so the smell is horrific, said photographer .","Images show appalling conditions at a landfill at Matuail in Dhaka .
+It's the product of over three and a half million people's rubbish .
+The waste is nearly all organic, so the smell is horrific, said photographer .",38.81072598967447,3.6586966514587402,0.07662609219551086,182,46,14.955631256103516,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_94,"Youngster has inherited condition which requires regular medication .
+Schoolboy disappeared from  south London home sparking huge hunt .
+He was seen, alone, walking towards a nearby station this morning .
+It emerged this afternoon that he has now been found in Hertfordshire .","Youngster has inherited condition which requires regular medication .
+Schoolboy disappeared from  south London home sparking huge hunt .
+He was seen, alone, walking towards a nearby station this morning .
+It emerged this afternoon that he has now been found in Hertfordshire .",100.0675493409874,4.6058454513549805,0.0449962355196476,11,52,14.758493900299072,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_94,"Youngster has inherited condition which requires regular medication .
+Schoolboy disappeared from  south London home sparking huge hunt .
+He was seen, alone, walking towards a nearby station this morning .
+It emerged this afternoon that he has now been found in Hertfordshire .","Youngster has inherited condition which requires regular medication .
+Schoolboy disappeared from  south London home sparking huge hunt .
+He was seen, alone, walking towards a nearby station this morning .
+It emerged this afternoon that he has now been found in Hertfordshire .",48.136838453484714,3.8740477561950684,0.07813428342342377,201,52,14.985142707824707,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_95,"Ru Hill trained in fine art in London .
+However, his heart was in surfing and he opened a surf retreat in Costa Rica .
+He says following a passion is important, but it has to make financial sense .","Ru Hill trained in fine art in London .
+However, his heart was in surfing and he opened a surf retreat in Costa Rica .
+He says following a passion is important, but it has to make financial sense .",64.97097674532998,4.173940658569336,0.044085897505283356,11,42,14.74652910232544,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_95,"Ru Hill trained in fine art in London .
+However, his heart was in surfing and he opened a surf retreat in Costa Rica .
+He says following a passion is important, but it has to make financial sense .","Ru Hill trained in fine art in London .
+However, his heart was in surfing and he opened a surf retreat in Costa Rica .
+He says following a passion is important, but it has to make financial sense .",39.279450879941635,3.670701503753662,0.07685038074851036,191,42,14.962103843688965,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_96,"Research led by Durham University studied a lunar volcanic eruption .
+The team found that the eruption was much bigger than was thought .
+It erupted 3.5 billion years ago and covered a Scotland-sized area in debris .
+This was thanks to the low gravity of the moon .
+The same 'mapping' technique will be used for Olympus Mons on Mars .","Research led by Durham University studied a lunar volcanic eruption .
+The team found that the eruption was much bigger than was thought .
+It erupted 3.5 billion years ago and covered a Scotland-sized area in debris .
+This was thanks to the low gravity of the moon .
+The same 'mapping' technique will be used for Olympus Mons on Mars .",28.958521565651957,3.3658645153045654,0.05177582800388336,11,68,14.77845573425293,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_96,"Research led by Durham University studied a lunar volcanic eruption .
+The team found that the eruption was much bigger than was thought .
+It erupted 3.5 billion years ago and covered a Scotland-sized area in debris .
+This was thanks to the low gravity of the moon .
+The same 'mapping' technique will be used for Olympus Mons on Mars .","Research led by Durham University studied a lunar volcanic eruption .
+The team found that the eruption was much bigger than was thought .
+It erupted 3.5 billion years ago and covered a Scotland-sized area in debris .
+This was thanks to the low gravity of the moon .
+The same 'mapping' technique will be used for Olympus Mons on Mars .",4.468653447218065,1.4970871210098267,0.07710814476013184,175,68,14.973212242126465,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_97,"A live-stream tour of the ship is underway .
+Japan's giant battleship Musashi was sunk off the Philippines in World War II .
+A team led by Microsoft co-founder Paul Allen said last week it had found the wreck .","A live-stream tour of the ship is underway .
+Japan's giant battleship Musashi was sunk off the Philippines in World War II .
+A team led by Microsoft co-founder Paul Allen said last week it had found the wreck .",43.00286358060552,3.7612667083740234,0.04434991255402565,11,45,14.75020170211792,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_97,"A live-stream tour of the ship is underway .
+Japan's giant battleship Musashi was sunk off the Philippines in World War II .
+A team led by Microsoft co-founder Paul Allen said last week it had found the wreck .","A live-stream tour of the ship is underway .
+Japan's giant battleship Musashi was sunk off the Philippines in World War II .
+A team led by Microsoft co-founder Paul Allen said last week it had found the wreck .",18.257937281525162,2.904599905014038,0.09755515679717064,212,45,14.990814685821533,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_98,"Donna Vasyli, 54, is charged with stabbing her husband to death last week .
+Phillip Vasyli, 59, was found stabbed multiple times at their Bahamas home .
+Judge denied Vasyli bail and told her she was not required to enter a plea .
+She is scheduled to reappear in the court on May 20 .","Donna Vasyli, 54, is charged with stabbing her husband to death last week .
+Phillip Vasyli, 59, was found stabbed multiple times at their Bahamas home .
+Judge denied Vasyli bail and told her she was not required to enter a plea .
+She is scheduled to reappear in the court on May 20 .",17.07060533150389,2.837357997894287,0.052359942346811295,11,74,14.785385131835938,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_98,"Donna Vasyli, 54, is charged with stabbing her husband to death last week .
+Phillip Vasyli, 59, was found stabbed multiple times at their Bahamas home .
+Judge denied Vasyli bail and told her she was not required to enter a plea .
+She is scheduled to reappear in the court on May 20 .","Donna Vasyli, 54, is charged with stabbing her husband to death last week .
+Phillip Vasyli, 59, was found stabbed multiple times at their Bahamas home .
+Judge denied Vasyli bail and told her she was not required to enter a plea .
+She is scheduled to reappear in the court on May 20 .",8.468319095427328,2.1363320350646973,0.09798599034547806,189,74,14.997093677520752,1,1.0,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,closed,none,0,summary_99,"Bacteria released by Tulane National Primate Research Center, Louisiana .
+Burkholderia pseudomallei causes potentially fatal infectious disease .
+Spreads to animals and humans through contaminated soil and water .
+Two monkeys have died from disease and one investigator hospitalised .
+Center treating release as 'serious' but denies any public health threat .","Bacteria released by Tulane National Primate Research Center, Louisiana .
+Burkholderia pseudomallei causes potentially fatal infectious disease .
+Spreads to animals and humans through contaminated soil and water .
+Two monkeys have died from disease and one investigator hospitalised .
+Center treating release as 'serious' but denies any public health threat .",37.600604245310606,3.6270201206207275,0.05171678960323334,11,66,14.775163650512695,1000000000,,37.756592750549316
+summary_ppl,qwen2.5-7b-instruct,Qwen/Qwen2.5-7B-Instruct,causal,7.0,direct_fp16,rag@1,rag,1,summary_99,"Bacteria released by Tulane National Primate Research Center, Louisiana .
+Burkholderia pseudomallei causes potentially fatal infectious disease .
+Spreads to animals and humans through contaminated soil and water .
+Two monkeys have died from disease and one investigator hospitalised .
+Center treating release as 'serious' but denies any public health threat .","Bacteria released by Tulane National Primate Research Center, Louisiana .
+Burkholderia pseudomallei causes potentially fatal infectious disease .
+Spreads to animals and humans through contaminated soil and water .
+Two monkeys have died from disease and one investigator hospitalised .
+Center treating release as 'serious' but denies any public health threat .",23.336868000468826,3.1500344276428223,0.07653909921646118,155,66,14.947339057922363,1,1.0,37.756592750549316

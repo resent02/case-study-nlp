@@ -1,0 +1,4 @@
+k,recall_at_k,median_gold_rank,min_gold_rank,max_gold_rank
+1,0.84,1.0,1,53
+3,0.93,1.0,1,53
+5,0.96,1.0,1,53

@@ -1,0 +1,310 @@
+eval_id,k,gold_rank,recall_at_k,gold_answer,query
+qa_0,1,1,1.0,Gina Louise Causey,Gina Louise Causey was charged with criminal mischief but wont face jail .
+qa_0,3,1,1.0,Gina Louise Causey,Gina Louise Causey was charged with criminal mischief but wont face jail .
+qa_0,5,1,1.0,Gina Louise Causey,Gina Louise Causey was charged with criminal mischief but wont face jail .
+qa_1,1,1,1.0,50 years,A large crowd walks the footsteps of those who marched 50 years ago .
+qa_1,3,1,1.0,50 years,A large crowd walks the footsteps of those who marched 50 years ago .
+qa_1,5,1,1.0,50 years,A large crowd walks the footsteps of those who marched 50 years ago .
+qa_2,1,1,1.0,Pan Yi,"Pan Yi went digging with a friend in the mountains in Shiyan, Hubei, China ."
+qa_2,3,1,1.0,Pan Yi,"Pan Yi went digging with a friend in the mountains in Shiyan, Hubei, China ."
+qa_2,5,1,1.0,Pan Yi,"Pan Yi went digging with a friend in the mountains in Shiyan, Hubei, China ."
+qa_3,1,1,1.0,3,"Analize Osceola of Hollywood, Florida, called police on Thursday to say that Ahizya Osceola, 3, was missing ."
+qa_3,3,1,1.0,3,"Analize Osceola of Hollywood, Florida, called police on Thursday to say that Ahizya Osceola, 3, was missing ."
+qa_3,5,1,1.0,3,"Analize Osceola of Hollywood, Florida, called police on Thursday to say that Ahizya Osceola, 3, was missing ."
+qa_4,1,1,1.0,Swatch,Swatch will use low cost NFC chips to add payment capabilities to watch .
+qa_4,3,1,1.0,Swatch,Swatch will use low cost NFC chips to add payment capabilities to watch .
+qa_4,5,1,1.0,Swatch,Swatch will use low cost NFC chips to add payment capabilities to watch .
+qa_5,1,1,1.0,Author HQ,Author HQ is one of the most popular features of the fair .
+qa_5,3,1,1.0,Author HQ,Author HQ is one of the most popular features of the fair .
+qa_5,5,1,1.0,Author HQ,Author HQ is one of the most popular features of the fair .
+qa_6,1,1,1.0,List,List split into two parts and appears to be in two sets of handwriting .
+qa_6,3,1,1.0,List,List split into two parts and appears to be in two sets of handwriting .
+qa_6,5,1,1.0,List,List split into two parts and appears to be in two sets of handwriting .
+qa_7,1,1,1.0,68,"Leo Dennis Kozlowski, 68, now lives in a small, rented apartment in midtown Manhattan with third wife Kimberly ."
+qa_7,3,1,1.0,68,"Leo Dennis Kozlowski, 68, now lives in a small, rented apartment in midtown Manhattan with third wife Kimberly ."
+qa_7,5,1,1.0,68,"Leo Dennis Kozlowski, 68, now lives in a small, rented apartment in midtown Manhattan with third wife Kimberly ."
+qa_8,1,1,1.0,Everyday,Everyday objects with many closely-packed holes can be a trigger for people who report suffering from trypophobia .
+qa_8,3,1,1.0,Everyday,Everyday objects with many closely-packed holes can be a trigger for people who report suffering from trypophobia .
+qa_8,5,1,1.0,Everyday,Everyday objects with many closely-packed holes can be a trigger for people who report suffering from trypophobia .
+qa_9,1,1,1.0,Brendan Taylor,Nottinghamshire have moved to sign Zimbabwe batsman Brendan Taylor .
+qa_9,3,1,1.0,Brendan Taylor,Nottinghamshire have moved to sign Zimbabwe batsman Brendan Taylor .
+qa_9,5,1,1.0,Brendan Taylor,Nottinghamshire have moved to sign Zimbabwe batsman Brendan Taylor .
+qa_10,1,1,1.0,17,"Lottie, 17, walked in Sonia Rykiel show ."
+qa_10,3,1,1.0,17,"Lottie, 17, walked in Sonia Rykiel show ."
+qa_10,5,1,1.0,17,"Lottie, 17, walked in Sonia Rykiel show ."
+qa_11,1,1,1.0,18,Scientists combined 18-years of ice thinning data from three satellites .
+qa_11,3,1,1.0,18,Scientists combined 18-years of ice thinning data from three satellites .
+qa_11,5,1,1.0,18,Scientists combined 18-years of ice thinning data from three satellites .
+qa_12,1,5,0.0,Phil Bardsley,Wayne Rooney re-enacted boxing after a video emerged which appears to show him being knocked out by former team-mate Phil Bardsley .
+qa_12,3,5,0.0,Phil Bardsley,Wayne Rooney re-enacted boxing after a video emerged which appears to show him being knocked out by former team-mate Phil Bardsley .
+qa_12,5,5,1.0,Phil Bardsley,Wayne Rooney re-enacted boxing after a video emerged which appears to show him being knocked out by former team-mate Phil Bardsley .
+qa_13,1,1,1.0,AirAsia,Search for victims of AirAsia plane crash is finally coming to an end .
+qa_13,3,1,1.0,AirAsia,Search for victims of AirAsia plane crash is finally coming to an end .
+qa_13,5,1,1.0,AirAsia,Search for victims of AirAsia plane crash is finally coming to an end .
+qa_14,1,1,1.0,2016,Ted Cruz's decision to jump-start the 2016 election season is an implicit admission of the challenges he faces .
+qa_14,3,1,1.0,2016,Ted Cruz's decision to jump-start the 2016 election season is an implicit admission of the challenges he faces .
+qa_14,5,1,1.0,2016,Ted Cruz's decision to jump-start the 2016 election season is an implicit admission of the challenges he faces .
+qa_15,1,2,0.0,"25,000","More than 25,000 will attend the London Super Comic Book Convention ."
+qa_15,3,2,1.0,"25,000","More than 25,000 will attend the London Super Comic Book Convention ."
+qa_15,5,2,1.0,"25,000","More than 25,000 will attend the London Super Comic Book Convention ."
+qa_16,1,1,1.0,Large Hadron Collider,Large Hadron Collider is about to ramp up for its second three-year run .
+qa_16,3,1,1.0,Large Hadron Collider,Large Hadron Collider is about to ramp up for its second three-year run .
+qa_16,5,1,1.0,Large Hadron Collider,Large Hadron Collider is about to ramp up for its second three-year run .
+qa_17,1,1,1.0,Mark Goodacre,Religion professor Mark Goodacre appears in each episode of the program .
+qa_17,3,1,1.0,Mark Goodacre,Religion professor Mark Goodacre appears in each episode of the program .
+qa_17,5,1,1.0,Mark Goodacre,Religion professor Mark Goodacre appears in each episode of the program .
+qa_18,1,1,1.0,3,Great Britain beat the United States 3-2 in Davis Cup in Glasgow .
+qa_18,3,1,1.0,3,Great Britain beat the United States 3-2 in Davis Cup in Glasgow .
+qa_18,5,1,1.0,3,Great Britain beat the United States 3-2 in Davis Cup in Glasgow .
+qa_19,1,1,1.0,"6,000","David Pearce, from Walsall, beat more than 6,000 entrants in competition ."
+qa_19,3,1,1.0,"6,000","David Pearce, from Walsall, beat more than 6,000 entrants in competition ."
+qa_19,5,1,1.0,"6,000","David Pearce, from Walsall, beat more than 6,000 entrants in competition ."
+qa_20,1,1,1.0,Labour,Labour leader ranked fourth by his local paper in town where he is MP .
+qa_20,3,1,1.0,Labour,Labour leader ranked fourth by his local paper in town where he is MP .
+qa_20,5,1,1.0,Labour,Labour leader ranked fourth by his local paper in town where he is MP .
+qa_21,1,1,1.0,10,"A 10-year-old Michigan boy seemingly ran over his 9-year-old brother with a stolen car in the state's northern Lower Peninsula, authorities said ."
+qa_21,3,1,1.0,10,"A 10-year-old Michigan boy seemingly ran over his 9-year-old brother with a stolen car in the state's northern Lower Peninsula, authorities said ."
+qa_21,5,1,1.0,10,"A 10-year-old Michigan boy seemingly ran over his 9-year-old brother with a stolen car in the state's northern Lower Peninsula, authorities said ."
+qa_22,1,1,1.0,370,Modern tracking technology might have helped solve the mystery of Malaysia Airlines Flight 370 .
+qa_22,3,1,1.0,370,Modern tracking technology might have helped solve the mystery of Malaysia Airlines Flight 370 .
+qa_22,5,1,1.0,370,Modern tracking technology might have helped solve the mystery of Malaysia Airlines Flight 370 .
+qa_23,1,1,1.0,6.5 million,Social security has not updated the death records of 6.5 million people .
+qa_23,3,1,1.0,6.5 million,Social security has not updated the death records of 6.5 million people .
+qa_23,5,1,1.0,6.5 million,Social security has not updated the death records of 6.5 million people .
+qa_24,1,1,1.0,25,Survey shows 25 per cent of Chinese men have hair-losing issues .
+qa_24,3,1,1.0,25,Survey shows 25 per cent of Chinese men have hair-losing issues .
+qa_24,5,1,1.0,25,Survey shows 25 per cent of Chinese men have hair-losing issues .
+qa_25,1,1,1.0,Trafficking,Cornyn and Klobuchar: Trafficking stealing kids' childhoods .
+qa_25,3,1,1.0,Trafficking,Cornyn and Klobuchar: Trafficking stealing kids' childhoods .
+qa_25,5,1,1.0,Trafficking,Cornyn and Klobuchar: Trafficking stealing kids' childhoods .
+qa_26,1,1,1.0,Steven McDonald,Steven McDonald and John Wright were part of 'industrial' crime network .
+qa_26,3,1,1.0,Steven McDonald,Steven McDonald and John Wright were part of 'industrial' crime network .
+qa_26,5,1,1.0,Steven McDonald,Steven McDonald and John Wright were part of 'industrial' crime network .
+qa_27,1,1,1.0,35,"Steven Rollett, 35, disappeared while snowboarding off-piste in Meribel ."
+qa_27,3,1,1.0,35,"Steven Rollett, 35, disappeared while snowboarding off-piste in Meribel ."
+qa_27,5,1,1.0,35,"Steven Rollett, 35, disappeared while snowboarding off-piste in Meribel ."
+qa_28,1,1,1.0,Natasa Vukotic,Natasa Vukotic publicly remembered her teenage daughter for the first time .
+qa_28,3,1,1.0,Natasa Vukotic,Natasa Vukotic publicly remembered her teenage daughter for the first time .
+qa_28,5,1,1.0,Natasa Vukotic,Natasa Vukotic publicly remembered her teenage daughter for the first time .
+qa_29,1,1,1.0,The Year Of Ethnic Castings,"The movie website published a story on Tuesday titled 'The Year Of Ethnic Castings - About Time Or Too Much Of Good Thing'
+Deadline's co-editor Nellie Andreeva wrote the article about a surge in diver"
+qa_29,3,1,1.0,The Year Of Ethnic Castings,"The movie website published a story on Tuesday titled 'The Year Of Ethnic Castings - About Time Or Too Much Of Good Thing'
+Deadline's co-editor Nellie Andreeva wrote the article about a surge in diver"
+qa_29,5,1,1.0,The Year Of Ethnic Castings,"The movie website published a story on Tuesday titled 'The Year Of Ethnic Castings - About Time Or Too Much Of Good Thing'
+Deadline's co-editor Nellie Andreeva wrote the article about a surge in diver"
+qa_30,1,1,1.0,Billi Mucklow,Andy Carroll and fiancee Billi Mucklow are soon to parent their first child .
+qa_30,3,1,1.0,Billi Mucklow,Andy Carroll and fiancee Billi Mucklow are soon to parent their first child .
+qa_30,5,1,1.0,Billi Mucklow,Andy Carroll and fiancee Billi Mucklow are soon to parent their first child .
+qa_31,1,1,1.0,Tony Douglas,Tony Douglas will head up MoD's equipment programme from September .
+qa_31,3,1,1.0,Tony Douglas,Tony Douglas will head up MoD's equipment programme from September .
+qa_31,5,1,1.0,Tony Douglas,Tony Douglas will head up MoD's equipment programme from September .
+qa_32,1,1,1.0,15,The leaflets were dropped in a canister by F-15 fighter jet last week .
+qa_32,3,1,1.0,15,The leaflets were dropped in a canister by F-15 fighter jet last week .
+qa_32,5,1,1.0,15,The leaflets were dropped in a canister by F-15 fighter jet last week .
+qa_33,1,1,1.0,OKC Thunder,Surgery fixed fracture to zygomatic arch of OKC Thunder guard's  cheek .
+qa_33,3,1,1.0,OKC Thunder,Surgery fixed fracture to zygomatic arch of OKC Thunder guard's  cheek .
+qa_33,5,1,1.0,OKC Thunder,Surgery fixed fracture to zygomatic arch of OKC Thunder guard's  cheek .
+qa_34,1,1,1.0,Featherstone Prison,Adam Ali is currently serving a seven year sentence at Featherstone Prison .
+qa_34,3,1,1.0,Featherstone Prison,Adam Ali is currently serving a seven year sentence at Featherstone Prison .
+qa_34,5,1,1.0,Featherstone Prison,Adam Ali is currently serving a seven year sentence at Featherstone Prison .
+qa_35,1,2,0.0,New York City,New York City and Orlando City face each other in their first MLS match .
+qa_35,3,2,1.0,New York City,New York City and Orlando City face each other in their first MLS match .
+qa_35,5,2,1.0,New York City,New York City and Orlando City face each other in their first MLS match .
+qa_36,1,2,0.0,James Ward,James Ward fought back from two sets down against John Isner .
+qa_36,3,2,1.0,James Ward,James Ward fought back from two sets down against John Isner .
+qa_36,5,2,1.0,James Ward,James Ward fought back from two sets down against John Isner .
+qa_37,1,6,0.0,6,Scotland have lost all four matches so far in RBS 6 Nations .
+qa_37,3,6,0.0,6,Scotland have lost all four matches so far in RBS 6 Nations .
+qa_37,5,6,0.0,6,Scotland have lost all four matches so far in RBS 6 Nations .
+qa_38,1,1,1.0,33,The 33-year-old was glamorous in navy as she arrived at Cheltenham .
+qa_38,3,1,1.0,33,The 33-year-old was glamorous in navy as she arrived at Cheltenham .
+qa_38,5,1,1.0,33,The 33-year-old was glamorous in navy as she arrived at Cheltenham .
+qa_39,1,1,1.0,sexually explicit films,"State law prohibits booze when it comes to 'sexually explicit films'
+Apparently at least two theaters have been ordered to comply with the restrictions - leaving many moviegoers up in arms ."
+qa_39,3,1,1.0,sexually explicit films,"State law prohibits booze when it comes to 'sexually explicit films'
+Apparently at least two theaters have been ordered to comply with the restrictions - leaving many moviegoers up in arms ."
+qa_39,5,1,1.0,sexually explicit films,"State law prohibits booze when it comes to 'sexually explicit films'
+Apparently at least two theaters have been ordered to comply with the restrictions - leaving many moviegoers up in arms ."
+qa_40,1,1,1.0,Barrister,Barrister expected to make a series of appearances in run-up to polling day .
+qa_40,3,1,1.0,Barrister,Barrister expected to make a series of appearances in run-up to polling day .
+qa_40,5,1,1.0,Barrister,Barrister expected to make a series of appearances in run-up to polling day .
+qa_41,1,1,1.0,75,One jumped from upper level just 75 yards away from other .
+qa_41,3,1,1.0,75,One jumped from upper level just 75 yards away from other .
+qa_41,5,1,1.0,75,One jumped from upper level just 75 yards away from other .
+qa_42,1,1,1.0,New York City FC,New York City FC ace David Villa has provided backing vocals for anthem .
+qa_42,3,1,1.0,New York City FC,New York City FC ace David Villa has provided backing vocals for anthem .
+qa_42,5,1,1.0,New York City FC,New York City FC ace David Villa has provided backing vocals for anthem .
+qa_43,1,1,1.0,Geoff Parling,Geoff Parling has overcome concussion and knee injuries to take his place .
+qa_43,3,1,1.0,Geoff Parling,Geoff Parling has overcome concussion and knee injuries to take his place .
+qa_43,5,1,1.0,Geoff Parling,Geoff Parling has overcome concussion and knee injuries to take his place .
+qa_44,1,1,1.0,24,Two jewellery store ram raids have taken place in Canberra within 24 hours .
+qa_44,3,1,1.0,24,Two jewellery store ram raids have taken place in Canberra within 24 hours .
+qa_44,5,1,1.0,24,Two jewellery store ram raids have taken place in Canberra within 24 hours .
+qa_45,1,1,1.0,Stores,Stores like Argos have transformed their shops with space-age technology .
+qa_45,3,1,1.0,Stores,Stores like Argos have transformed their shops with space-age technology .
+qa_45,5,1,1.0,Stores,Stores like Argos have transformed their shops with space-age technology .
+qa_46,1,1,1.0,David Beckham,Some men like David Beckham and Brad Pitt fail to pull off the look .
+qa_46,3,1,1.0,David Beckham,Some men like David Beckham and Brad Pitt fail to pull off the look .
+qa_46,5,1,1.0,David Beckham,Some men like David Beckham and Brad Pitt fail to pull off the look .
+qa_47,1,1,1.0,60,Travelzoo found that 60% of British women are open to idea of solo travel .
+qa_47,3,1,1.0,60,Travelzoo found that 60% of British women are open to idea of solo travel .
+qa_47,5,1,1.0,60,Travelzoo found that 60% of British women are open to idea of solo travel .
+qa_48,1,1,1.0,Israel Institute,Israel Institute of Technology researchers studied human retinas .
+qa_48,3,1,1.0,Israel Institute,Israel Institute of Technology researchers studied human retinas .
+qa_48,5,1,1.0,Israel Institute,Israel Institute of Technology researchers studied human retinas .
+qa_49,1,1,1.0,33,"Mark Healey, 33, was at big wave surfing spot Mavericks in California ."
+qa_49,3,1,1.0,33,"Mark Healey, 33, was at big wave surfing spot Mavericks in California ."
+qa_49,5,1,1.0,33,"Mark Healey, 33, was at big wave surfing spot Mavericks in California ."
+qa_50,1,1,1.0,Larry Dixon,Race car driver Larry Dixon was involved in a horrific crash Saturday afternoon .
+qa_50,3,1,1.0,Larry Dixon,Race car driver Larry Dixon was involved in a horrific crash Saturday afternoon .
+qa_50,5,1,1.0,Larry Dixon,Race car driver Larry Dixon was involved in a horrific crash Saturday afternoon .
+qa_51,1,1,1.0,5,Shock figures obtained by MailOnline reveal crime on bail every 5 minutes .
+qa_51,3,1,1.0,5,Shock figures obtained by MailOnline reveal crime on bail every 5 minutes .
+qa_51,5,1,1.0,5,Shock figures obtained by MailOnline reveal crime on bail every 5 minutes .
+qa_52,1,1,1.0,35,A truck crashed into a highway bridge under construction along Interstate 35 in Salado on Thursday morning .
+qa_52,3,1,1.0,35,A truck crashed into a highway bridge under construction along Interstate 35 in Salado on Thursday morning .
+qa_52,5,1,1.0,35,A truck crashed into a highway bridge under construction along Interstate 35 in Salado on Thursday morning .
+qa_53,1,2,0.0,England,England manager Roy Hodgson's current deal runs until next summer .
+qa_53,3,2,1.0,England,England manager Roy Hodgson's current deal runs until next summer .
+qa_53,5,2,1.0,England,England manager Roy Hodgson's current deal runs until next summer .
+qa_54,1,1,1.0,Circular San Diego,Kathleen Ferrier from Circular San Diego spoke about Junniper Avang .
+qa_54,3,1,1.0,Circular San Diego,Kathleen Ferrier from Circular San Diego spoke about Junniper Avang .
+qa_54,5,1,1.0,Circular San Diego,Kathleen Ferrier from Circular San Diego spoke about Junniper Avang .
+qa_55,1,1,1.0,29,"An Aboriginal girl, 7, was raped by a man, 29, near Alice Springs ."
+qa_55,3,1,1.0,29,"An Aboriginal girl, 7, was raped by a man, 29, near Alice Springs ."
+qa_55,5,1,1.0,29,"An Aboriginal girl, 7, was raped by a man, 29, near Alice Springs ."
+qa_56,1,1,1.0,Thefts,Thefts took place over the past ten years but only came to light recently .
+qa_56,3,1,1.0,Thefts,Thefts took place over the past ten years but only came to light recently .
+qa_56,5,1,1.0,Thefts,Thefts took place over the past ten years but only came to light recently .
+qa_57,1,1,1.0,36,New YouGov opinion poll puts Labour on 36% and Tories on 32% .
+qa_57,3,1,1.0,36,New YouGov opinion poll puts Labour on 36% and Tories on 32% .
+qa_57,5,1,1.0,36,New YouGov opinion poll puts Labour on 36% and Tories on 32% .
+qa_58,1,1,1.0,West Ham,West Ham chairman was elevated to the House of Lords  last year .
+qa_58,3,1,1.0,West Ham,West Ham chairman was elevated to the House of Lords  last year .
+qa_58,5,1,1.0,West Ham,West Ham chairman was elevated to the House of Lords  last year .
+qa_59,1,7,0.0,Benjamin Netanyahu,Benjamin Netanyahu dismissed idea of Palestinian state during campaign .
+qa_59,3,7,0.0,Benjamin Netanyahu,Benjamin Netanyahu dismissed idea of Palestinian state during campaign .
+qa_59,5,7,0.0,Benjamin Netanyahu,Benjamin Netanyahu dismissed idea of Palestinian state during campaign .
+qa_60,1,1,1.0,Thousands,Thousands travel abroad for cheaper surgeries to beat waiting lists .
+qa_60,3,1,1.0,Thousands,Thousands travel abroad for cheaper surgeries to beat waiting lists .
+qa_60,5,1,1.0,Thousands,Thousands travel abroad for cheaper surgeries to beat waiting lists .
+qa_61,1,1,1.0,Jacob Saveisberg,Jacob Saveisberg was forced to pose with police officers after his arrest .
+qa_61,3,1,1.0,Jacob Saveisberg,Jacob Saveisberg was forced to pose with police officers after his arrest .
+qa_61,5,1,1.0,Jacob Saveisberg,Jacob Saveisberg was forced to pose with police officers after his arrest .
+qa_62,1,1,1.0,90,Kelly Gissendaner made recording 90 minutes before scheduled execution .
+qa_62,3,1,1.0,90,Kelly Gissendaner made recording 90 minutes before scheduled execution .
+qa_62,5,1,1.0,90,Kelly Gissendaner made recording 90 minutes before scheduled execution .
+qa_63,1,1,1.0,"600,000","600,000 women took on roles in mills, laboratories and factories to help First World War effort on Home Front ."
+qa_63,3,1,1.0,"600,000","600,000 women took on roles in mills, laboratories and factories to help First World War effort on Home Front ."
+qa_63,5,1,1.0,"600,000","600,000 women took on roles in mills, laboratories and factories to help First World War effort on Home Front ."
+qa_64,1,3,0.0,1,Roma held Juventus to a 1-1 draw in the top-of-the-table clash .
+qa_64,3,3,1.0,1,Roma held Juventus to a 1-1 draw in the top-of-the-table clash .
+qa_64,5,3,1.0,1,Roma held Juventus to a 1-1 draw in the top-of-the-table clash .
+qa_65,1,2,0.0,The NHS,The NHS is launching phone apps to help people cope with depression .
+qa_65,3,2,1.0,The NHS,The NHS is launching phone apps to help people cope with depression .
+qa_65,5,2,1.0,The NHS,The NHS is launching phone apps to help people cope with depression .
+qa_66,1,1,1.0,42,Originally it was thought the journey from one side of the Earth to the other - such as London to Antipodes Islands - would take 42 minutes .
+qa_66,3,1,1.0,42,Originally it was thought the journey from one side of the Earth to the other - such as London to Antipodes Islands - would take 42 minutes .
+qa_66,5,1,1.0,42,Originally it was thought the journey from one side of the Earth to the other - such as London to Antipodes Islands - would take 42 minutes .
+qa_67,1,1,1.0,Women,"Women unknowingly filmed in shower, on train and in public by creep ."
+qa_67,3,1,1.0,Women,"Women unknowingly filmed in shower, on train and in public by creep ."
+qa_67,5,1,1.0,Women,"Women unknowingly filmed in shower, on train and in public by creep ."
+qa_68,1,4,0.0,17,"UK had hotter weather than Barcelona, Rome and Athens at the weekend - with the mercury hitting 17.5C ."
+qa_68,3,4,0.0,17,"UK had hotter weather than Barcelona, Rome and Athens at the weekend - with the mercury hitting 17.5C ."
+qa_68,5,4,1.0,17,"UK had hotter weather than Barcelona, Rome and Athens at the weekend - with the mercury hitting 17.5C ."
+qa_69,1,1,1.0,30,RedDot Hotel in Taiwan has installed a 30 metre long stainless steel slide so guests don't have to wait for the lift .
+qa_69,3,1,1.0,30,RedDot Hotel in Taiwan has installed a 30 metre long stainless steel slide so guests don't have to wait for the lift .
+qa_69,5,1,1.0,30,RedDot Hotel in Taiwan has installed a 30 metre long stainless steel slide so guests don't have to wait for the lift .
+qa_70,1,3,0.0,Emre Can,Liverpool's Emre Can positive about the future of the club .
+qa_70,3,3,1.0,Emre Can,Liverpool's Emre Can positive about the future of the club .
+qa_70,5,3,1.0,Emre Can,Liverpool's Emre Can positive about the future of the club .
+qa_71,1,1,1.0,Aidan Turner,Aidan Turner has been dating fellow actor Sarah Greene for four years .
+qa_71,3,1,1.0,Aidan Turner,Aidan Turner has been dating fellow actor Sarah Greene for four years .
+qa_71,5,1,1.0,Aidan Turner,Aidan Turner has been dating fellow actor Sarah Greene for four years .
+qa_72,1,1,1.0,Christian Connor,Christian Connor was a mental health support worker at two hospitals .
+qa_72,3,1,1.0,Christian Connor,Christian Connor was a mental health support worker at two hospitals .
+qa_72,5,1,1.0,Christian Connor,Christian Connor was a mental health support worker at two hospitals .
+qa_73,1,8,0.0,Emirates Stadium,Brazil face Chile at the Emirates Stadium in a friendly on Sunday .
+qa_73,3,8,0.0,Emirates Stadium,Brazil face Chile at the Emirates Stadium in a friendly on Sunday .
+qa_73,5,8,0.0,Emirates Stadium,Brazil face Chile at the Emirates Stadium in a friendly on Sunday .
+qa_74,1,1,1.0,Lucas Oil Stadium,"Look for gay rights protests at Lucas Oil Stadium as the men's college basketball tournament comes to Indianapolis, where the NCAA is based ."
+qa_74,3,1,1.0,Lucas Oil Stadium,"Look for gay rights protests at Lucas Oil Stadium as the men's college basketball tournament comes to Indianapolis, where the NCAA is based ."
+qa_74,5,1,1.0,Lucas Oil Stadium,"Look for gay rights protests at Lucas Oil Stadium as the men's college basketball tournament comes to Indianapolis, where the NCAA is based ."
+qa_75,1,1,1.0,Germany,"Paul the cow, a rescued resident of the animal sanctuary in Germany was filmed as he enjoyed a grooming session on a giant cleaning machine ."
+qa_75,3,1,1.0,Germany,"Paul the cow, a rescued resident of the animal sanctuary in Germany was filmed as he enjoyed a grooming session on a giant cleaning machine ."
+qa_75,5,1,1.0,Germany,"Paul the cow, a rescued resident of the animal sanctuary in Germany was filmed as he enjoyed a grooming session on a giant cleaning machine ."
+qa_76,1,1,1.0,Six Nations,"England, Ireland and Wales can all win the Six Nations title on Saturday ."
+qa_76,3,1,1.0,Six Nations,"England, Ireland and Wales can all win the Six Nations title on Saturday ."
+qa_76,5,1,1.0,Six Nations,"England, Ireland and Wales can all win the Six Nations title on Saturday ."
+qa_77,1,1,1.0,Scott Brown,Scott Brown was photographed slumped in a street in Edinburgh last week .
+qa_77,3,1,1.0,Scott Brown,Scott Brown was photographed slumped in a street in Edinburgh last week .
+qa_77,5,1,1.0,Scott Brown,Scott Brown was photographed slumped in a street in Edinburgh last week .
+qa_78,1,1,1.0,33,"Group of Chelsea fans stopped Souleymane Sylla, 33, getting onto the train ."
+qa_78,3,1,1.0,33,"Group of Chelsea fans stopped Souleymane Sylla, 33, getting onto the train ."
+qa_78,5,1,1.0,33,"Group of Chelsea fans stopped Souleymane Sylla, 33, getting onto the train ."
+qa_79,1,1,1.0,Christopher,"Police confirmed baby Christopher Swist, who was on life support, died ."
+qa_79,3,1,1.0,Christopher,"Police confirmed baby Christopher Swist, who was on life support, died ."
+qa_79,5,1,1.0,Christopher,"Police confirmed baby Christopher Swist, who was on life support, died ."
+qa_80,1,1,1.0,The Belgian,The Belgian duo took to the dance floor on Monday night with some friends .
+qa_80,3,1,1.0,The Belgian,The Belgian duo took to the dance floor on Monday night with some friends .
+qa_80,5,1,1.0,The Belgian,The Belgian duo took to the dance floor on Monday night with some friends .
+qa_81,1,1,1.0,Bangladeshi,Suspect was undocumented Bangladeshi settler .
+qa_81,3,1,1.0,Bangladeshi,Suspect was undocumented Bangladeshi settler .
+qa_81,5,1,1.0,Bangladeshi,Suspect was undocumented Bangladeshi settler .
+qa_82,1,1,1.0,1987,"GIF creator: It's pronounced ""JIF""
+Steve Wilhite created the Graphics Interchange Format in 1987 at Compuserve ."
+qa_82,3,1,1.0,1987,"GIF creator: It's pronounced ""JIF""
+Steve Wilhite created the Graphics Interchange Format in 1987 at Compuserve ."
+qa_82,5,1,1.0,1987,"GIF creator: It's pronounced ""JIF""
+Steve Wilhite created the Graphics Interchange Format in 1987 at Compuserve ."
+qa_83,1,1,1.0,Jaguar Land Rover,Jaguar Land Rover has breathed new life into its iconic Defender model .
+qa_83,3,1,1.0,Jaguar Land Rover,Jaguar Land Rover has breathed new life into its iconic Defender model .
+qa_83,5,1,1.0,Jaguar Land Rover,Jaguar Land Rover has breathed new life into its iconic Defender model .
+qa_84,1,1,1.0,Francis,Francis revealed he hasn't enjoyed a slice pizza since being elected  Pope .
+qa_84,3,1,1.0,Francis,Francis revealed he hasn't enjoyed a slice pizza since being elected  Pope .
+qa_84,5,1,1.0,Francis,Francis revealed he hasn't enjoyed a slice pizza since being elected  Pope .
+qa_85,1,1,1.0,1,West Ham United lost 1-0 to Chelsea at Upton Park on Wednesday .
+qa_85,3,1,1.0,1,West Ham United lost 1-0 to Chelsea at Upton Park on Wednesday .
+qa_85,5,1,1.0,1,West Ham United lost 1-0 to Chelsea at Upton Park on Wednesday .
+qa_86,1,1,1.0,Charles Aranguiz,Chile midfielder Charles Aranguiz is reportedly a target for Arsenal .
+qa_86,3,1,1.0,Charles Aranguiz,Chile midfielder Charles Aranguiz is reportedly a target for Arsenal .
+qa_86,5,1,1.0,Charles Aranguiz,Chile midfielder Charles Aranguiz is reportedly a target for Arsenal .
+qa_87,1,1,1.0,Victoria,An ice-cream parlour in Victoria has created a Vegemite flavour .
+qa_87,3,1,1.0,Victoria,An ice-cream parlour in Victoria has created a Vegemite flavour .
+qa_87,5,1,1.0,Victoria,An ice-cream parlour in Victoria has created a Vegemite flavour .
+qa_88,1,2,0.0,2015,Ireland crowned 2015 Six Nations champions after dramatic final day .
+qa_88,3,2,1.0,2015,Ireland crowned 2015 Six Nations champions after dramatic final day .
+qa_88,5,2,1.0,2015,Ireland crowned 2015 Six Nations champions after dramatic final day .
+qa_89,1,1,1.0,Manchester United,Jurgen Klopp had lauded ex-Manchester United midfielder Shinji Kagawa .
+qa_89,3,1,1.0,Manchester United,Jurgen Klopp had lauded ex-Manchester United midfielder Shinji Kagawa .
+qa_89,5,1,1.0,Manchester United,Jurgen Klopp had lauded ex-Manchester United midfielder Shinji Kagawa .
+qa_90,1,53,0.0,UEFA Champions League,Arsenal face Monaco on Tuesday night in the UEFA Champions League .
+qa_90,3,53,0.0,UEFA Champions League,Arsenal face Monaco on Tuesday night in the UEFA Champions League .
+qa_90,5,53,0.0,UEFA Champions League,Arsenal face Monaco on Tuesday night in the UEFA Champions League .
+qa_91,1,1,1.0,Flavia Pennetta,Defending champion Flavia Pennetta beat Maria Sharapova in three sets .
+qa_91,3,1,1.0,Flavia Pennetta,Defending champion Flavia Pennetta beat Maria Sharapova in three sets .
+qa_91,5,1,1.0,Flavia Pennetta,Defending champion Flavia Pennetta beat Maria Sharapova in three sets .
+qa_92,1,1,1.0,Veterinarian Dr Jess Beer,Veterinarian Dr Jess Beer says the metal arrow was 'quite deeply imbedded' in the cat's right eye .
+qa_92,3,1,1.0,Veterinarian Dr Jess Beer,Veterinarian Dr Jess Beer says the metal arrow was 'quite deeply imbedded' in the cat's right eye .
+qa_92,5,1,1.0,Veterinarian Dr Jess Beer,Veterinarian Dr Jess Beer says the metal arrow was 'quite deeply imbedded' in the cat's right eye .
+qa_93,1,1,1.0,Matuail,Images show appalling conditions at a landfill at Matuail in Dhaka .
+qa_93,3,1,1.0,Matuail,Images show appalling conditions at a landfill at Matuail in Dhaka .
+qa_93,5,1,1.0,Matuail,Images show appalling conditions at a landfill at Matuail in Dhaka .
+qa_94,1,1,1.0,Youngster,Youngster has inherited condition which requires regular medication .
+qa_94,3,1,1.0,Youngster,Youngster has inherited condition which requires regular medication .
+qa_94,5,1,1.0,Youngster,Youngster has inherited condition which requires regular medication .
+qa_95,1,1,1.0,Ru Hill,Ru Hill trained in fine art in London .
+qa_95,3,1,1.0,Ru Hill,Ru Hill trained in fine art in London .
+qa_95,5,1,1.0,Ru Hill,Ru Hill trained in fine art in London .
+qa_96,1,1,1.0,Durham University,Research led by Durham University studied a lunar volcanic eruption .
+qa_96,3,1,1.0,Durham University,Research led by Durham University studied a lunar volcanic eruption .
+qa_96,5,1,1.0,Durham University,Research led by Durham University studied a lunar volcanic eruption .
+qa_97,1,2,0.0,World War II,Japan's giant battleship Musashi was sunk off the Philippines in World War II .
+qa_97,3,2,1.0,World War II,Japan's giant battleship Musashi was sunk off the Philippines in World War II .
+qa_97,5,2,1.0,World War II,Japan's giant battleship Musashi was sunk off the Philippines in World War II .
+qa_98,1,1,1.0,54,"Donna Vasyli, 54, is charged with stabbing her husband to death last week ."
+qa_98,3,1,1.0,54,"Donna Vasyli, 54, is charged with stabbing her husband to death last week ."
+qa_98,5,1,1.0,54,"Donna Vasyli, 54, is charged with stabbing her husband to death last week ."
+qa_99,1,4,0.0,Tulane National Primate Research,"Bacteria released by Tulane National Primate Research Center, Louisiana ."
+qa_99,3,4,0.0,Tulane National Primate Research,"Bacteria released by Tulane National Primate Research Center, Louisiana ."
+qa_99,5,4,1.0,Tulane National Primate Research,"Bacteria released by Tulane National Primate Research Center, Louisiana ."
